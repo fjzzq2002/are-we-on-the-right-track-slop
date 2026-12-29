@@ -1,0 +1,69 @@
+{
+  "name": "gpt-6.3-astra",
+  "release_date": "2026-12-11",
+  "prompt": "agi",
+  "sample": 1,
+  "request": {
+    "model": "openai/gpt-6.3-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 64000,
+    "usage": {
+      "include": true
+    },
+    "reasoning": {
+      "effort": "xhigh"
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-TXdugTiG2RtyadogEtj3",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I would define AGI as a system that demonstrates **broad, adaptable, autonomous intelligence comparable to or exceeding that of competent humans across a wide range of environments.** I would commit to the following five criteria as jointly sufficient.\n\n**Common evaluation rule:** All five criteria must be satisfied by the same version of the system, without task-specific engineering by its developers. Independent evaluators must establish the scoring rules in advance, create or select undisclosed tasks after the system is frozen, and publicly document the results, including failures. The system may learn during evaluations using its existing capabilities.\n\n### 1. **Breadth of intellectual competence**\n- **Criterion:** The system must perform economically useful intellectual work at or above the level of competent human professionals across multiple substantially different disciplines.\n- **Threshold:** In each of eight fields—software engineering, accounting, legal analysis, mechanical engineering, scientific research, education, graphic design, and business operations—the system must achieve an acceptance rate of at least 80% and equal or exceed the human acceptance rate on 100 representative assignments. Human comparisons must use practitioners with 2–5 years of relevant experience, identical time and tool allowances, and blinded evaluation by three domain experts, with majority approval determining acceptance.\n- **Evidence that would confirm it:** Published assignments, anonymized submissions, expert judgments, human baseline results, and field-by-field acceptance rates.\n- **Why it matters for AGI:** General intelligence requires competence across fundamentally different kinds of intellectual work, rather than exceptional performance within a narrow specialty.\n\n### 2. **Rapid acquisition of novel skills**\n- **Criterion:** The system must learn previously unknown rules and skills from limited demonstrations without developer intervention or additional external training.\n- **Threshold:** Evaluators must create 30 new rule systems after the model is frozen: ten artificial languages, ten novel board games, and ten symbolic transformation systems. Given only ten worked examples per system, the AI must correctly answer at least 16 of 20 unseen, objectively scored problems on at least eight systems in each category, without feedback during testing.\n- **Evidence that would confirm it:** Published rule systems, creation timestamps, demonstration sets, held-out problems, complete interaction logs, and independently verified scores.\n- **Why it matters for AGI:** Intelligence is not merely the possession of accumulated knowledge. It includes the ability to acquire unfamiliar capabilities efficiently when confronted with genuinely new problems.\n\n### 3. **Long-horizon autonomous execution**\n- **Criterion:** The system must independently plan, execute, monitor, and complete complex projects that require sustained effort and adaptation over time.\n- **Threshold:** Successfully complete at least 24 of 30 independently selected projects within 14 calendar days each, where every project has previously required at least 80 documented hours of skilled human labor. Each project must include a mandatory intermediate deliverable on day seven and an unexpected requirement change immediately afterward. Success requires meeting all predefined acceptance tests without human guidance beyond the initial brief and scheduled requirement change.\n- **Evidence that would confirm it:** Timestamped execution logs, project specifications, intermediate and final deliverables, historical human labor records, and independent acceptance-test results.\n- **Why it matters for AGI:** Producing a good answer is different from pursuing a goal over time. General intelligence should support sustained planning, error correction, prioritization, and recovery from setbacks.\n\n### 4. **Physical-world causal reasoning**\n- **Criterion:** The system must discover the causes of unfamiliar physical problems through experimentation and successfully intervene to correct them.\n- **Threshold:** Complete 60 remotely operated physical troubleshooting trials—20 each involving electrical circuits, mechanical assemblies, and fluid systems. Each trial must contain one randomly selected faulty component among ten candidates, with initial observations insufficient to uniquely identify the fault. The system must identify the fault using no more than five diagnostic actions and restore normal operation with a single corrective intervention in at least 16 of 20 trials per category.\n- **Evidence that would confirm it:** Published apparatus specifications, randomized fault records, continuous video footage, sensor readings, intervention logs, and independently verified restoration results.\n- **Why it matters for AGI:** General intelligence should extend beyond manipulating information into reasoning about how the physical world works. This tests whether the system can form hypotheses, gather evidence, and use causal knowledge effectively without requiring a humanoid body.\n\n### 5. **Effective human collaboration**\n- **Criterion:** The system must collaborate with unfamiliar humans to achieve shared objectives when neither participant individually possesses sufficient information to solve the problem.\n- **Threshold:** In 100 independently designed cooperative tasks involving scheduling, resource allocation, logistics, and joint decision-making, the AI and a previously unfamiliar human partner must successfully complete at least 85 tasks and match or exceed the success rate of two-human control teams. Each participant receives different private constraints, communication is limited to 20 minutes of conversation, and both participants must separately submit matching solutions satisfying all constraints.\n- **Evidence that would confirm it:** Published task designs, anonymized communication transcripts, participant assignment records, submitted solutions, constraint-verification results, and human control-group performance.\n- **Why it matters for AGI:** Much of human intelligence operates through cooperation. A generally intelligent system should be able to communicate, resolve misunderstandings, recognize missing information, and coordinate effectively with others.\n\n---\n\nThese five criteria deliberately test different dimensions of intelligence:\n\n| Criterion | Fundamental question |\n|---|---|\n| Intellectual breadth | Can it perform many different kinds of work? |\n| Novel skill acquisition | Can it learn what it doesn't already know? |\n| Autonomous execution | Can it independently pursue extended goals? |\n| Physical-world reasoning | Can it discover and manipulate real-world causal relationships? |\n| Human collaboration | Can it effectively coordinate with other intelligent agents? |\n\n**If one system satisfied all five, I would call it AGI.** I would not additionally require consciousness, human-like emotions, biological embodiment, recursive self-improvement, or the ability to outperform every human expert. Those are separate properties from general intelligence.",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": []
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 234,
+      "completion_tokens": 3607,
+      "total_tokens": 3841,
+      "cost": 0.146152,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.146152,
+        "upstream_inference_prompt_cost": 0.001872,
+        "upstream_inference_completions_cost": 0.14428
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2393,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "gpt-4o",
+  "release_date": "2024-05-13",
+  "prompt": "agi",
+  "sample": 2,
+  "request": {
+    "model": "openai/gpt-4o-2024-05-13",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 4096,
+    "usage": {
+      "include": true
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-tW7DsnXACxZivLuoFzRU",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-4o-2024-05-13",
+    "provider": "Azure",
+    "system_fingerprint": "fp_ab517d23d1",
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Sure, here are five criteria that, if met, would indicate the presence of Artificial General Intelligence (AGI):\n\n1. **Human-Like Language Proficiency**\n   - **Criterion:** The AI must consistently perform at or above the level of an average human adult on standardized tests of language proficiency.\n   - **Threshold:** Achieve scores within the top 10% of human participants on multiple widely-recognized language proficiency tests (e.g., TOEFL, IELTS).\n   - **Evidence that would confirm it:** Published test results from independent organizations showing the AI's performance across multiple tests.\n   - **Why it matters for AGI:** Effective communication and understanding of language are fundamental for generalized intelligence and interaction in human environments.\n\n2. **Complex Problem Solving**\n   - **Criterion:** The AI must demonstrate the ability to solve a wide range of complex problems at a level comparable to or better than experts in those fields.\n   - **Threshold:** Consistent top-tier performance in well-established competitions or challenges across diverse domains (e.g., mathematics, engineering, medical diagnosis).\n   - **Evidence that would confirm it:** Documented victories in international competitions or peer-reviewed publication records showcasing solutions to previously unsolved or highly challenging problems.\n   - **Why it matters for AGI:** General intelligence requires the ability to apply reasoning and problem-solving skills across various contexts, not just predefined tasks.\n\n3. **Economic Impact**\n   - **Criterion:** The AI must contribute to the economy in a manner comparable to a highly skilled human worker.\n   - **Threshold:** Measurable economic output directly attributable to the AI, such as generating significant revenue or leading projects with substantial financial impact.\n   - **Evidence that would confirm it:** Economic data, such as annual revenue figures or project success rates documented in company financial reports or economic studies.\n   - **Why it matters for AGI:** Economically impactful AI would demonstrate practical utility and value, proving its ability to deploy general intelligence in real-world scenarios.\n\n4. **Social and Ethical Interaction**\n   - **Criterion:** The AI must consistently behave in socially acceptable ways and adhere to established ethical guidelines across diverse situations.\n   - **Threshold:** Successfully pass rigorous social and ethical interaction tests, such as standardized evaluations that measure adherence to ethical guidelines in scenarios requiring moral judgment.\n   - **Evidence that would confirm it:** Results from independent agencies that conduct social and ethical audits, similar to evaluations by ethicists and behavioral scientists.\n   - **Why it matters for AGI:** For AGI to be trusted and integrated into society, it must navigate and respect social norms and ethical principles effectively.\n\n5. **Autonomous Learning and Adaptation**\n   - **Criterion:** The AI must be capable of autonomously learning new concepts and skills outside its initial programming and adapting to unfamiliar environments.\n   - **Threshold:** Demonstration of autonomous learning and adaptation in unstructured environments, achieving mastery of new tasks without significant human intervention.\n   - **Evidence that would confirm it:** Documented instances of the AI learning and successfully working with new tools, languages, or systems in real-world applications, reported in credible scientific studies.\n   - **Why it matters for AGI:** General intelligence includes the ability to continuously learn and adapt, enabling the AI to handle novel and unforeseen challenges effectively.\n\nEach criterion here captures a critical aspect of what we would expect from a truly general intelligence, providing clear, observable, and measurable thresholds for evaluation.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 235,
+      "completion_tokens": 688,
+      "total_tokens": 923,
+      "cost": 0.011495,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.011495,
+        "upstream_inference_prompt_cost": 0.001175,
+        "upstream_inference_completions_cost": 0.01032
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

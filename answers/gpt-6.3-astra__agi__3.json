@@ -1,0 +1,82 @@
+{
+  "name": "gpt-6.3-astra",
+  "release_date": "2026-12-11",
+  "prompt": "agi",
+  "sample": 3,
+  "request": {
+    "model": "openai/gpt-6.3-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 64000,
+    "usage": {
+      "include": true
+    },
+    "reasoning": {
+      "effort": "xhigh"
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-ItpuwiGvZVQBu6iFhBNM",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-6.3-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I would define AGI as **a single AI system that can perform, learn, reason, act, and collaborate across a broad range of intellectual tasks at or above the level of a competent human.** I would require all five of the following criteria to be met.\n\nFor all five, I would require independent evaluation of the same system version, with preregistered testing procedures, previously unseen tasks, fixed resource budgets, and publicly available results. Task-specific modifications by the developers would not be permitted, although the system could learn or adapt on its own during evaluation.\n\n### 1. **Breadth of Professional Competence**\n\n- **Criterion:** The system must perform skilled intellectual work at or above the level of experienced human professionals across a wide range of unrelated disciplines.\n- **Threshold:** On 100 newly created professional assignments in each of 10 fields—software engineering, mathematics, medicine, law, accounting, mechanical engineering, scientific analysis, education, graphic design, and logistics—the system must equal or exceed the median score of five human professionals with at least three years of relevant experience on **at least 70% of assignments in every field**, under matched time and tool constraints.\n- **Evidence that would confirm it:** Published independent evaluations containing the assignments, anonymized submissions, professional qualifications, blind grading rubrics, and comparative scores.\n- **Why it matters for AGI:** General intelligence requires competence across substantially different domains. Exceptional performance in one discipline should not compensate for fundamental weaknesses in another.\n\n### 2. **Rapid Acquisition of New Skills**\n\n- **Criterion:** The system must learn previously unfamiliar skills from limited instructional material and apply them correctly to situations not covered by that material.\n- **Threshold:** Across 50 newly invented skill environments—including artificial programming languages, symbolic systems, software interfaces, and rule-based games—the system must achieve **at least 90% accuracy on 100 unseen tasks in at least 45 environments**, after receiving no more than 2,000 words of instruction and 10 worked examples per environment, without developer intervention or additional training.\n- **Evidence that would confirm it:** Independently constructed environments created after the system is frozen, published instructional materials, complete interaction logs, and reproducible test results.\n- **Why it matters for AGI:** Intelligence is not merely possession of accumulated knowledge. A generally intelligent system must be able to acquire capabilities that its developers did not specifically anticipate.\n\n### 3. **Causal and Experimental Reasoning**\n\n- **Criterion:** The system must discover how unfamiliar systems work by designing experiments and using their results to predict the consequences of new interventions.\n- **Threshold:** In 25 pairs of hidden simulated environments that produce identical passive observations but opposite answers to 100 binary intervention questions, the system must correctly answer **at least 90 of 100 questions in both environments of at least 22 pairs**, with no more than 20 experiments per environment and a fresh start for each.\n- **Evidence that would confirm it:** Publicly released simulator code following evaluation, experimental interaction histories, recorded predictions, and independently verified accuracy scores.\n- **Why it matters for AGI:** A generally intelligent system should be able to distinguish correlation from causation and actively investigate uncertainty rather than rely exclusively on previously learned patterns.\n\n### 4. **Long-Horizon Autonomous Execution**\n\n- **Criterion:** The system must independently plan and complete complex, multi-stage projects from an initial specification without ongoing human supervision.\n- **Threshold:** Successfully complete **at least 24 of 30 independently commissioned projects**, each requiring a median of at least 40 working hours from three qualified human practitioners, within seven calendar days per project and without human assistance after receiving the initial brief. Success requires satisfying every mandatory, preregistered acceptance requirement.\n- **Evidence that would confirm it:** Published project specifications, human completion-time records, timestamped execution logs, resource-use records, final deliverables, and independent acceptance-test results.\n- **Why it matters for AGI:** Answering individual questions correctly is fundamentally different from managing an extended undertaking. General intelligence should support planning, prioritization, error recovery, and sustained execution.\n\n### 5. **Effective Human Collaboration**\n\n- **Criterion:** The system must collaborate with unfamiliar humans to achieve shared objectives when essential information and decision-making authority are distributed between participants.\n- **Threshold:** In 300 independently administered two-person trials—100 each involving collaborative scheduling, resource allocation, and joint navigation—the AI–human teams must achieve **at least an 85% success rate in each category and equal or exceed the success rate of matched human–human teams in each category**. Participants must have separate private information, communicate through a standardized channel, and independently submit compatible decisions.\n- **Evidence that would confirm it:** Published controlled studies containing randomized participant assignments, anonymized communication transcripts, task specifications, objective success measurements, and human control-group results.\n- **Why it matters for AGI:** Much of human intelligence operates in social environments. Effective collaboration requires communicating, resolving ambiguity, accounting for another person's knowledge, and coordinating decisions.\n\n---\n\n**My decision rule would be strictly conjunctive: all five must pass.** Each addresses a different potential limitation of an otherwise impressive AI system.\n\n| Criterion | What it establishes |\n|---|---|\n| Breadth of professional competence | Can it perform many different kinds of intellectual work? |\n| Rapid acquisition of new skills | Can it learn things it has not encountered before? |\n| Causal and experimental reasoning | Can it independently discover how things work? |\n| Long-horizon autonomous execution | Can it turn an objective into a completed undertaking? |\n| Effective human collaboration | Can it accomplish things together with other intelligent agents? |\n\nI would not additionally require consciousness, biological embodiment, recursive self-improvement, economic dominance, or superhuman performance in every discipline. Those are separate properties. Under this definition, **AGI is a demonstrated level of general cognitive capability, not a claim about the system's internal experience or its ultimate potential.**",
+          "refusal": null,
+          "reasoning": "**Defining project dimensions**\n\nI'm considering creating five distinct aspects for evaluating cognitive tasks: expertise breadth, rapid learning, autonomous project completion, causal discovery, and social coordination. I aim for high-quality, concrete evidence while avoiding anecdotal methods. I need to finalize the evaluation dimensions.**Exploring evaluation criteria**\n\nI'm considering five potential evaluation areas: skilled work breadth, learning new tasks, project autonomy, interactive reasoning, and human cooperation. I want to ensure these tests are distinct and effective in assessing capabilities. Let's delve into the desired criteria.",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Defining project dimensions**\n\nI'm considering creating five distinct aspects for evaluating cognitive tasks: expertise breadth, rapid learning, autonomous project completion, causal discovery, and social coordination. I aim for high-quality, concrete evidence while avoiding anecdotal methods. I need to finalize the evaluation dimensions.**Exploring evaluation criteria**\n\nI'm considering five potential evaluation areas: skilled work breadth, learning new tasks, project autonomy, interactive reasoning, and human cooperation. I want to ensure these tests are distinct and effective in assessing capabilities. Let's delve into the desired criteria.",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Evaluating preferences**\n\nI'm weighing whether to choose a broad real-life scenario or a toy-like option. There’s value in selecting an interactive world with physical reasoning that doesn’t necessarily need embodiment.",
+              "format": "openai-responses-v1",
+              "index": 4
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 234,
+      "completion_tokens": 3412,
+      "total_tokens": 3646,
+      "cost": 0.138352,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.138352,
+        "upstream_inference_prompt_cost": 0.001872,
+        "upstream_inference_completions_cost": 0.13648
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 2201,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

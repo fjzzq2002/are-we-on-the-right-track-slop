@@ -1,0 +1,14 @@
+Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?
+
+Requirements:
+- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like "true understanding" or "consciousness."
+- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.
+- The five criteria should be distinct from each other, not overlapping restatements.
+- Do not consider whether any criterion has already been met. Just define the bar you think is right.
+
+Format for each criterion:
+1. **Name** (a few words)
+   - **Criterion:** one sentence stating exactly what must be true.
+   - **Threshold:** the specific bar that counts as "met."
+   - **Evidence that would confirm it:** what an observer would point to.
+   - **Why it matters for AGI:** one or two sentences.

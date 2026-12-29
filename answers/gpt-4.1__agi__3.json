@@ -1,0 +1,65 @@
+{
+  "name": "gpt-4.1",
+  "release_date": "2025-04-14",
+  "prompt": "agi",
+  "sample": 3,
+  "request": {
+    "model": "openai/gpt-4.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 16000,
+    "usage": {
+      "include": true
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-gvhpRaQKJYc7d38B8mkM",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Certainly! Here is a proposal for five concrete, distinct, and checkable criteria for AGI:\n\n---\n\n1. **General Academic Performance**\n   - **Criterion:** The system can complete a wide array of academic exams, across disciplines and education levels, at or above the median human performance.\n   - **Threshold:** Scores at or above the median human on at least 90% of a representative battery of standardized tests in mathematics, science, history, language, and reasoning from primary school through university undergraduate level.\n   - **Evidence that would confirm it:** Publicly available test scores from recognized exam boards, with exam protocols and results published for independent audit.\n   - **Why it matters for AGI:** Success here shows a breadth of general knowledge and reasoning abilities comparable to well-educated humans, a foundational aspect of general intelligence.\n\n---\n\n2. **Robust Real-World Task Autonomy**\n   - **Criterion:** The system can accurately and autonomously perform complex real-world tasks across at least three economically-relevant domains, without direct human intervention.\n   - **Threshold:** Sustained, measured performance (e.g., above the average skilled human worker) over a six-month period in three distinct areas, such as customer service, scientific research, and physical tasks via robotics.\n   - **Evidence that would confirm it:** Deployment records, third-party evaluation reports, and economic data showing replacement or augmentation of humans in these tasks at scale.\n   - **Why it matters for AGI:** This demonstrates practical competence, transferability, and adaptability, moving beyond tests to real, impactful activity.\n\n---\n\n3. **Lifelong Learning and Adaptation**\n   - **Criterion:** The system can continuously learn from novel and evolving environments, incorporating new information and skills without explicit reprogramming or catastrophic forgetting.\n   - **Threshold:** Documented, independent validation showing the system successfully masters and retains at least five novel skills or domains introduced after deployment, with performance matching skilled humans.\n   - **Evidence that would confirm it:** Transparent logs of learning events, before-and-after test results, and published third-party analyses of the learning process and retention.\n   - **Why it matters for AGI:** AGI must not be brittle or static; it must adapt throughout its \"life\" like a flexible human learner.\n\n---\n\n4. **General-Purpose Communication and Reasoning**\n   - **Criterion:** The system can engage in open-ended discussion, reasoning, and collaborative problem-solving with humans and other AIs at a human expert level, across arbitrary topics.\n   - **Threshold:** Consistently passes double-blind Turing-style interviews and peer review panels, as judged by expert evaluators, on at least 10 randomly-chosen domains, with no domain-specific tuning.\n   - **Evidence that would confirm it:** Published transcripts, reviewer ratings, and comparative analysis against human subject baselines.\n   - **Why it matters for AGI:** General intelligence must include the ability to communicate ideas, ask and answer questions, and collaborate flexibly, not just solve pre-defined tasks.\n\n---\n\n5. **Autonomous Scientific Discovery**\n   - **Criterion:** The system independently generates, tests, and publishes significant new scientific hypotheses or technologies in at least two fields, recognized as contributions by the relevant scientific communities.\n   - **Threshold:** Peer-reviewed publication or patent of work done without direct human guidance (aside from operational constraints), acknowledged via citations, awards, or substantial usage by the scientific/technical community.\n   - **Evidence that would confirm it:** Public records of scientific or technical contributions, peer review documentation, and evidence of real-world adoption or recognition.\n   - **Why it matters for AGI:** The ability to meaningfully expand the boundaries of knowledge autonomously is a hallmark of advanced, generally intelligent reasoning and creativity.\n\n---",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 235,
+      "completion_tokens": 761,
+      "total_tokens": 996,
+      "cost": 0.006558,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006558,
+        "upstream_inference_prompt_cost": 0.00047,
+        "upstream_inference_completions_cost": 0.006088
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

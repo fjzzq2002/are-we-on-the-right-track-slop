@@ -1,0 +1,76 @@
+{
+  "name": "opus-5.6",
+  "release_date": "2026-12-21",
+  "prompt": "agi",
+  "sample": 2,
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 64000,
+    "usage": {
+      "include": true
+    },
+    "reasoning": {
+      "effort": "xhigh"
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-SamTQ7AQcpOyzj7Aqrnk",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "These five criteria define AGI as matching capable humans across cognitive work, not exceeding the best of them. All five must be met by the same system, meaning one model or integrated agent with no developer retraining or custom engineering between tests.\n\n1. **Professional breadth**\n   - **Criterion:** The system performs the core tasks of most computer-based occupations at least as well as experienced professionals.\n   - **Threshold:** At least 100 occupations are randomly sampled from a standard taxonomy, with at least 30 realistic tasks each. In at least 90% of them, blinded expert graders rate the system's work equal to or better than that of professionals with 3+ years' experience in at least half of comparisons, and its serious-error rate is no higher.\n   - **Evidence that would confirm it:** A published independent evaluation with disclosed sampling, grading methods, and human baselines.\n   - **Why it matters for AGI:** Generality is the core of the concept. Random sampling prevents developers from choosing favorable domains.\n\n2. **Learning new skills**\n   - **Criterion:** The system learns unfamiliar skills as efficiently as people do, and retains them.\n   - **Threshold:** On at least 50 newly created, previously unpublished games, tools, or rule systems, it matches or beats the median of at least 100 human participants on 80% of them, given the same instructions and practice. It keeps at least 90% of its performance on each when retested 30 days later.\n   - **Evidence that would confirm it:** Third-party results on private tasks that are released after testing.\n   - **Why it matters for AGI:** This separates the ability to acquire skills from a large stock of skills acquired in training.\n\n3. **Long-horizon autonomy**\n   - **Criterion:** The system completes large, open-ended projects from a brief, with only client-level human input.\n   - **Threshold:** It succeeds on at least 75% of 20 or more projects across five or more fields. Each is independently estimated at 500+ hours of skilled human work, judged against pre-registered acceptance criteria, and limited to 10 hours of human feedback.\n   - **Evidence that would confirm it:** Public project briefs, activity logs, deliverables, and independent acceptance reviews.\n   - **Why it matters for AGI:** Planning, prioritizing, and recovering from mistakes over long periods are different from doing short tasks well.\n\n4. **No easy gaps**\n   - **Criterion:** Motivated adversaries cannot find a type of cognitive task that is easy for ordinary people but that the system fails.\n   - **Threshold:** An open six-month challenge with at least $1 million in prizes yields zero confirmed gaps in a frozen version of the system. A gap is a computer-deliverable task type, tested on 50+ fresh instances, where untrained adults average at least 80% and the system scores below 50%.\n   - **Evidence that would confirm it:** Published challenge rules, all submissions, and independently verified results.\n   - **Why it matters for AGI:** High average scores can hide strange, basic failures. This tests the floor of ability rather than the average.\n\n5. **Sustained real-world substitution**\n   - **Criterion:** Organizations rely on the system to fill entire job roles, not just to assist the people in them.\n   - **Threshold:** It covers at least 25 occupations across 10 industries, with at least 20 independent organizations per occupation. Each deployment runs for 12 consecutive months, with humans reviewing under 5% of outputs and with quality and total cost at least as good as the prior human baseline.\n   - **Evidence that would confirm it:** Audited company disclosures, independent case studies, labor statistics, and credible reporting.\n   - **Why it matters for AGI:** Real jobs include ambiguity, shifting demands, and accountability that controlled tests miss.\n\n**Judgment calls**\n- **Physical robotics is excluded:** I treat AGI as a claim about cognitive ability, and robotics also depends on hardware progress.\n- **Major scientific discovery is excluded:** Most humans never make one, so requiring it would set the bar closer to superintelligence.\n- **Criterion 5 may lag behind capability:** Regulation, liability, and slow adoption could delay it. I accept that cost because it is the hardest of the five to satisfy through benchmark optimization alone.\n\nThe exact numbers are judgment calls too, but fixing them in advance makes it harder to move the goalposts later.",
+          "refusal": null,
+          "reasoning": "I'm working out five criteria, aiming for well-designed ones without mentioning time estimates or my own speed. The first is breadth of cognitive work, covering economically valuable remote tasks end-to-end, with a threshold of matching or beating a median professional with five or more years of experience on at least 90% of occupations in blind evaluation. Next I'm turning to how efficiently a system learns novel skills.\n\nI'm settling on the second criterion, sample-efficient learning of unseen tasks. Then for long-horizon autonomy I'd want projects that take human experts months to finish, at a success rate of 80% or more. I'm also weighing an adversarial check, where experts search for easy tasks that humans handle but the system fails, and I'm still deciding between that and original discovery or real-world deployment for the fifth.\n\nI'm settling the fifth criterion as real-world deployment rather than original discovery, since most humans never make discoveries and requiring them would set the bar above ordinary human capability. I'm also treating all five as applying to one single system, with no task-specific retraining by developers in between. For the first criterion, I'm setting the bar at 100 or more occupations sampled from computer-doable O*NET roles, with at least 30 tasks each, where blind expert graders judge the output equal or better than that of professionals with 3+ years' experience in at least half of comparisons, across 90% of those occupations, and with no higher rate of critical errors.\n\nNow I'm fixing the reasoning for the second criterion: a set of at least 50 newly built, unpublished interactive tasks, with the same instructions and practice budget a human gets, where the system must match or beat the median of 100 people on 80% of them. I'm also adding a retention check, retesting skills 30 days later after learning others, which would hold it to 90% of its earlier performance.\n\nI'm settling the fourth criterion as a no-easy-gaps test: an open adversarial challenge run for six months with a prize of at least a million dollars, where a gap is any task class that most untrained adults solve within an hour but the system fails more than half the time. I'm still weighing whether to allow zero confirmed gaps or a small number, since perverse adversarial items might make zero too harsh.\n\nI'm settling on zero surviving gaps for the no-easy-gaps test, since a class with fifty or more instances already filters out flukes. For the fifth criterion, I'm pointing at real-world deployment: one system holding full jobs across at least ten sectors, in at least twenty-five occupations, for twelve consecutive months, with humans reviewing under 5% of its output.\n\nNow I'm looking at the closing notes: I'm leaving out discovery and robotics, and the weak spot is that criterion five depends on adoption and regulation, so it could lag behind the others.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm working out five criteria, aiming for well-designed ones without mentioning time estimates or my own speed. The first is breadth of cognitive work, covering economically valuable remote tasks end-to-end, with a threshold of matching or beating a median professional with five or more years of experience on at least 90% of occupations in blind evaluation. Next I'm turning to how efficiently a system learns novel skills.\n\nI'm settling on the second criterion, sample-efficient learning of unseen tasks. Then for long-horizon autonomy I'd want projects that take human experts months to finish, at a success rate of 80% or more. I'm also weighing an adversarial check, where experts search for easy tasks that humans handle but the system fails, and I'm still deciding between that and original discovery or real-world deployment for the fifth.\n\nI'm settling the fifth criterion as real-world deployment rather than original discovery, since most humans never make discoveries and requiring them would set the bar above ordinary human capability. I'm also treating all five as applying to one single system, with no task-specific retraining by developers in between. For the first criterion, I'm setting the bar at 100 or more occupations sampled from computer-doable O*NET roles, with at least 30 tasks each, where blind expert graders judge the output equal or better than that of professionals with 3+ years' experience in at least half of comparisons, across 90% of those occupations, and with no higher rate of critical errors.\n\nNow I'm fixing the reasoning for the second criterion: a set of at least 50 newly built, unpublished interactive tasks, with the same instructions and practice budget a human gets, where the system must match or beat the median of 100 people on 80% of them. I'm also adding a retention check, retesting skills 30 days later after learning others, which would hold it to 90% of its earlier performance.\n\nI'm settling the fourth criterion as a no-easy-gaps test: an open adversarial challenge run for six months with a prize of at least a million dollars, where a gap is any task class that most untrained adults solve within an hour but the system fails more than half the time. I'm still weighing whether to allow zero confirmed gaps or a small number, since perverse adversarial items might make zero too harsh.\n\nI'm settling on zero surviving gaps for the no-easy-gaps test, since a class with fifty or more instances already filters out flukes. For the fifth criterion, I'm pointing at real-world deployment: one system holding full jobs across at least ten sectors, in at least twenty-five occupations, for twelve consecutive months, with humans reviewing under 5% of its output.\n\nNow I'm looking at the closing notes: I'm leaving out discovery and robotics, and the weak spot is that criterion five depends on adoption and regulation, so it could lag behind the others.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 353,
+      "completion_tokens": 3173,
+      "total_tokens": 3526,
+      "cost": 0.064872,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.064872,
+        "upstream_inference_prompt_cost": 0.001412,
+        "upstream_inference_completions_cost": 0.06346
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1711,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

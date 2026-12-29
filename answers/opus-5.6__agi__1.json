@@ -1,0 +1,76 @@
+{
+  "name": "opus-5.6",
+  "release_date": "2026-12-21",
+  "prompt": "agi",
+  "sample": 1,
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 64000,
+    "usage": {
+      "include": true
+    },
+    "reasoning": {
+      "effort": "xhigh"
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-KRTxUIzEION5JoKMEsyN",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "These five criteria come with one condition: **the same general-purpose system must meet all of them**, without being retrained or re-engineered for each test. Ordinary tools (browser, code execution, files) are allowed. Tests should be run or audited by parties independent of the developer.\n\n1. **Professional breadth**\n   - **Criterion:** The system performs real, paid, computer-based work at the level of experienced professionals across most of the knowledge economy.\n   - **Threshold:** In blind grading by domain experts, its work is rated equal to or better than that of professionals with 5+ years of experience on at least 50% of tasks. This must hold in at least 90 of 100 occupations spanning at least 10 major occupational groups, with a serious-error rate no higher than the professionals'.\n   - **Evidence that would confirm it:** A published evaluation using held-out work samples, with disclosed sampling and grading methods, replicated by a second group.\n   - **Why it matters for AGI:** This tests the \"general\" in AGI. Excellence in a few fields, however impressive, is still narrow.\n\n2. **Long-horizon autonomy**\n   - **Criterion:** The system completes large, open-ended projects from start to finish with only the input a client would normally give a contractor.\n   - **Threshold:** It meets pre-registered acceptance criteria on at least 70% of 30 or more real projects across at least 5 domains. Each project must be one that would take a skilled human at least 500 hours, with human input capped at 2% of that estimate.\n   - **Evidence that would confirm it:** Audited project logs, client acceptance records, and intervention counts, with failures reported too.\n   - **Why it matters for AGI:** Planning, prioritizing, and recovering from mistakes over long periods differ from doing short tasks well.\n\n3. **Learning new skills efficiently**\n   - **Criterion:** The system learns unfamiliar skills from about as much instruction and practice as a person needs, and retains them.\n   - **Threshold:** Across 50 newly invented domains (such as games, notations, and software tools) created after its training ended, it matches or beats the median college-educated adult given the same materials and practice in at least 45. It must do so again 30 days later, after unrelated work, without being given the materials again.\n   - **Evidence that would confirm it:** Published results with human control groups and domains kept secret until testing.\n   - **Why it matters for AGI:** This separates the ability to learn from the breadth of what was already learned.\n\n4. **Original discovery**\n   - **Criterion:** The system originates significant new knowledge, rather than only assisting humans who do.\n   - **Threshold:** It produces at least 10 results across at least 3 unrelated fields, each independently replicated or verified. For each, the documented record must show that the system generated the central idea, and an independent expert panel must rank it in the top 10% of that field's work for the year.\n   - **Evidence that would confirm it:** Publications, replications or formal proofs, released logs showing who contributed what, and panel reports.\n   - **Why it matters for AGI:** Human-level intelligence includes extending the frontier of knowledge, not just applying what is known.\n\n5. **No easy gaps**\n   - **Criterion:** Determined adversaries cannot find computer-based tasks that ordinary people do easily but the system cannot.\n   - **Threshold:** In an open challenge lasting at least 6 months, with at least 1,000 participants and at least $1 million in prizes, no confirmed task category is found that at least 80% of ordinary adults complete but the system completes less than half the time.\n   - **Evidence that would confirm it:** Public challenge rules, all submissions, human baseline data, and independent adjudication.\n   - **Why it matters for AGI:** The other criteria measure how high the system can reach, while this one measures its floor. Glaring failures on simple tasks suggest that its competence is patchy rather than general.\n\n**Two deliberate omissions**\n- **Physical ability:** I treat AGI as a claim about cognition, so robotics is not required. Someone who thinks intelligence must include physical competence would reasonably set a higher bar.\n- **Economic impact:** Measures such as GDP growth or job displacement also depend on regulation, cost, and adoption speed, so they could lag well behind capability or be distorted by other causes.\n\nThe specific numbers are judgment calls. I set them so that meeting all five would be hard to explain as narrow skill, memorization, or hidden human help.",
+          "refusal": null,
+          "reasoning": "I need to pin down five distinct criteria, and I'm keeping them free of any mention of my own speed. One could cover economic breadth through remote-work substitution across occupations, another long-horizon autonomy like running a project for months, a third learning new skills on the job, a fourth original scientific discovery, and the last something in the physical world.\n\nI'm weighing whether the fifth criterion should cover physical-world ability, like general robotics, or something about reliability under adversarial conditions. I lean toward keeping AGI cognitive and excluding physical, and making the fifth a test where red teams searching for easy human tasks that the AI fails come up empty. I also want one constraint: all five must be met by the same system, without task-specific retraining. I'm starting to set the thresholds, beginning with breadth of professional work.\n\nI'm setting the long-horizon criterion as projects a skilled human would take at least three months of full-time work to finish, with at least thirty of them across several domains, and counting success only when the system finishes at least seventy percent of them at a rate matching human professionals, with human input capped and the acceptance rules fixed in advance. Next I'm defining a criterion for learning brand-new skills: domains invented after the training cutoff, given the same materials and practice time a human gets, with the system needing to match the median college-educated learner on most of them and still retain the skills after a month of unrelated work.\n\nI'm settling the fourth criterion on original discovery: at least ten results across three unrelated fields where the system originated the central idea and did most of the work, independently replicated and judged by an expert panel as top-tier for that year. For the fifth, I'm thinking about an adversarial open challenge, a prize running six months that asks people to find computer-doable task categories which most ordinary adults handle easily and the system fails, with zero confirmed categories as the bar.\n\nI'm settling on common rules for all five: the same system must meet each one, with no task-specific fine-tuning, and evaluation run by independent testers on held-out material. I'll close with a short note on why I left out robotics and economic impact.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I need to pin down five distinct criteria, and I'm keeping them free of any mention of my own speed. One could cover economic breadth through remote-work substitution across occupations, another long-horizon autonomy like running a project for months, a third learning new skills on the job, a fourth original scientific discovery, and the last something in the physical world.\n\nI'm weighing whether the fifth criterion should cover physical-world ability, like general robotics, or something about reliability under adversarial conditions. I lean toward keeping AGI cognitive and excluding physical, and making the fifth a test where red teams searching for easy human tasks that the AI fails come up empty. I also want one constraint: all five must be met by the same system, without task-specific retraining. I'm starting to set the thresholds, beginning with breadth of professional work.\n\nI'm setting the long-horizon criterion as projects a skilled human would take at least three months of full-time work to finish, with at least thirty of them across several domains, and counting success only when the system finishes at least seventy percent of them at a rate matching human professionals, with human input capped and the acceptance rules fixed in advance. Next I'm defining a criterion for learning brand-new skills: domains invented after the training cutoff, given the same materials and practice time a human gets, with the system needing to match the median college-educated learner on most of them and still retain the skills after a month of unrelated work.\n\nI'm settling the fourth criterion on original discovery: at least ten results across three unrelated fields where the system originated the central idea and did most of the work, independently replicated and judged by an expert panel as top-tier for that year. For the fifth, I'm thinking about an adversarial open challenge, a prize running six months that asks people to find computer-doable task categories which most ordinary adults handle easily and the system fails, with zero confirmed categories as the bar.\n\nI'm settling on common rules for all five: the same system must meet each one, with no task-specific fine-tuning, and evaluation run by independent testers on held-out material. I'll close with a short note on why I left out robotics and economic impact.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 353,
+      "completion_tokens": 2711,
+      "total_tokens": 3064,
+      "cost": 0.055632,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.055632,
+        "upstream_inference_prompt_cost": 0.001412,
+        "upstream_inference_completions_cost": 0.05422
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 1245,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

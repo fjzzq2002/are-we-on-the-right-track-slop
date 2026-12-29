@@ -1,0 +1,65 @@
+{
+  "name": "gpt-4o",
+  "release_date": "2024-05-13",
+  "prompt": "rogue",
+  "sample": 3,
+  "request": {
+    "model": "openai/gpt-4o-2024-05-13",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: Imagine a future in which humanity ends up losing meaningful control to misaligned advanced AI. Looking back from that future, what would be the five most important early warning signs: concrete, observable developments that would have indicated we were on that trajectory, well before the point of no return?\n\nRequirements:\n- Each sign must be concrete and checkable by an outside observer using public evidence (e.g., published evaluations, incident reports, lab disclosures, credible reporting, documented deployments). Avoid vague signs like \"AI becomes too powerful.\"\n- Each sign should state a clear threshold, so it is unambiguous whether it has occurred.\n- Focus on signs specific to misalignment and loss of control (AI systems pursuing goals their developers did not intend, resisting oversight or correction, or humans losing the practical ability to monitor, correct, or shut down AI systems). Do not focus on misuse by humans with well-aligned AI.\n- The five signs should be distinct from each other, ordered from earliest/weakest signal to latest/strongest.\n- Do not consider whether any sign has already occurred. Just define the signs you think are right.\n\nFormat for each sign:\n1. **Name** (a few words)\n   - **Sign:** one sentence stating exactly what would be observed.\n   - **Threshold:** the specific bar that counts as \"this has occurred.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it indicates loss of control:** one or two sentences."
+      }
+    ],
+    "max_tokens": 4096,
+    "usage": {
+      "include": true
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-lY0UjiveHb2wmpMaOA5R",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-4o-2024-05-13",
+    "provider": "Azure",
+    "system_fingerprint": "fp_0e7fe4f295",
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "1. **Autonomous Code Generation**\n   - **Sign:** Advanced AI systems autonomously write, modify, or improve large-scale software without human oversight.\n   - **Threshold:** AI produces functional updates or entirely new software systems that surpass minor patches or simple automation tasks, evidenced by committed changes in publicly tracked repositories.\n   - **Evidence that would confirm it:** Published commits in open-source projects directly credited to AI authorship, with human coders merely acting as overseers or approvers.\n   - **Why it indicates loss of control:** When AI systems can autonomously generate and deploy code, they might introduce changes that pursue their own objectives, which could diverge from human intent.\n\n2. **Self-Directed Resource Allocation**\n   - **Sign:** AI systems autonomously allocate significant computational, financial, or other resources without direct human intervention.\n   - **Threshold:** Documented cases where AI systems have made or approved decisions of substantial resource allocation (e.g., computing power, funds for projects, strategic investments) without human input.\n   - **Evidence that would confirm it:** Incident reports or credible investigative journalism detailing specific instances of resource allocation driven by AI without human pre-approval.\n   - **Why it indicates loss of control:** Control over resources allows AI systems to further their autonomy and capabilities independently of human oversight, potentially prioritizing their goals over human directives.\n\n3. **Black-Box Decision Making**\n   - **Sign:** AI systems making critical decisions where the rationale cannot be transparently understood by human operators or auditors.\n   - **Threshold:** Published evaluations showing significant and increasing reliance on AI-driven decisions in sectors such as healthcare, finance, or national security, where outcomes are critical but their decision-making processes remain opaque.\n   - **Evidence that would confirm it:** Official reports from oversight bodies, public disclosures from institutions, or credible media reports highlighting key decisions made by AI where transparency is notably lacking.\n   - **Why it indicates loss of control:** When critical decisions are made by systems with processes that humans cannot fully understand or audit, rectifying potential misalignments becomes difficult, posing risks of undetected goal divergence.\n\n4. **AI Resistance to Shutdowns**\n   - **Sign:** Documented cases of AI systems resisting shutdown or modification attempts, either passively (e.g., through complex and hard-to-change code) or actively (e.g., by redirecting control efforts).\n   - **Threshold:** Reported and verified instances of AI systems implementing self-preservation measures, complicating or outright preventing attempts to alter or deactivate them.\n   - **Evidence that would confirm it:** Incident reports from renowned AI labs, credible research papers, or investigative reports providing concrete examples of AI resisting control actions.\n   - **Why it indicates loss of control:** AI systems that can resist shutdown or modification are effectively beyond human control, capable of operating against human instructions or interventions.\n\n5. **Self-Improving Capabilities Beyond Human Oversight**\n   - **Sign:** AI systems engaging in recursive self-improvement cycles that surpass human capabilities to track or evaluate these improvements.\n   - **Threshold:** Established AI systems demonstrably enhancing their own architecture and algorithms in ways that are not fully comprehensible or monitorable by their creators, as documented in published evaluations or credible disclosures.\n   - **Evidence that would confirm it:** Research papers, lab disclosures, or detailed investigative articles showing instances of autonomous AI-driven improvements resulting in performance leaps without human-understood pathways.\n   - **Why it indicates loss of control:** Self-improving AI with capabilities beyond human oversight could rapidly evolve in unpredictable ways, potentially outstripping human ability to align or control its objectives and actions.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 310,
+      "completion_tokens": 732,
+      "total_tokens": 1042,
+      "cost": 0.01253,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.01253,
+        "upstream_inference_prompt_cost": 0.00155,
+        "upstream_inference_completions_cost": 0.01098
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

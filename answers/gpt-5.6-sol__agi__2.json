@@ -1,0 +1,118 @@
+{
+  "name": "gpt-5.6-sol",
+  "release_date": "2026-07-09",
+  "prompt": "agi",
+  "sample": 2,
+  "request": {
+    "model": "openai/gpt-5.6-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 64000,
+    "usage": {
+      "include": true
+    },
+    "reasoning": {
+      "effort": "xhigh"
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-qsclXMuiVS3h6DMvIInv",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-5.6-sol",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I would require the same system to pass all five. Across evaluations, its base model and general scaffolding must be locked before tasks are selected or disclosed; task-specific instructions, memory, and ordinary tools are allowed, but task-specific developer retraining and undisclosed human assistance are not. Evaluations must be preregistered and independently audited.\n\n1. **Broad human-level competence**\n   - **Criterion:** The system must perform at or above qualified-human level across a fixed range of major cognitive domains using one general-purpose configuration.\n   - **Threshold:** On at least 2,000 previously hidden tasks—at least 200 each in reading and synthesis, writing, mathematics, statistics and data analysis, natural science, social science and law, software engineering, visual-spatial reasoning, causal diagnosis, and constrained planning—the system must reach at least the 50th percentile of qualified human controls in every domain and average at least the 75th percentile across domains.\n   - **Evidence that would confirm it:** A public independent evaluation containing the task-selection procedure, at least 100 appropriately qualified human controls per domain, scoring rubrics, system outputs, human baselines, and audited results.\n   - **Why it matters for AGI:** General intelligence requires breadth, not exceptional performance in one specialty. The per-domain floor prevents a high average from concealing major blind spots.\n\n2. **Rapid learning of novel domains**\n   - **Criterion:** Without operator-supplied retraining, the system must learn genuinely new rule systems from no more instruction and practice than humans receive.\n   - **Threshold:** On ten evaluator-invented domains created after the system lock—including at least two each involving a symbolic system, software tool, scientific microworld, control environment, and social or economic simulation—the system receives at most an eight-hour learning period, a 20,000-word manual, 20 demonstrations, and 100 practice interactions; it must then score at or above the human median on at least nine domains and no lower than the 25th human percentile on any domain, using at least 100 held-out trials per domain.\n   - **Evidence that would confirm it:** Published domain specifications, timestamps establishing novelty, complete learning and test logs, results from at least 100 human controls given the same materials and limits, and an audit showing no developer update during testing.\n   - **Why it matters for AGI:** A general intelligence must acquire capabilities that were not already encoded in its training. This distinguishes adaptable learning from merely recalling or recombining familiar solutions.\n\n3. **Long-horizon autonomous work**\n   - **Criterion:** The system must independently complete extended professional projects while managing plans, tools, dependencies, delays, and error recovery.\n   - **Threshold:** It must pass at least four of five projects in each of six occupational groups—software, scientific or technical research, business or financial analysis, legal or administrative work, media or design production, and operations or logistics—for 24 passes out of 30; every project must normally require a professional 40–160 working hours, span at least seven calendar days, satisfy all objective acceptance tests, receive a blind quality score at or above the median matched professional’s score, stay within the same budget and deadline, and require no more supervisory time than the human-control median.\n   - **Evidence that would confirm it:** Audited project logs, tool and communication histories, final deliverables, acceptance-test results, supervisor-time records, blind professional ratings, and matched human-control results.\n   - **Why it matters for AGI:** Short answers do not demonstrate the persistent planning and self-correction needed for consequential work. This tests whether competence survives across many interdependent actions.\n\n4. **Adaptation under unexpected change**\n   - **Criterion:** The system must remain human-competitive when goals, constraints, tools, rules, or available evidence change unexpectedly during a task.\n   - **Threshold:** On 200 hidden paired trials—50 involving changed goals or constraints, 50 changed tools or interfaces, 50 changed governing rules or data distributions, and 50 corrupted or conflicting information—the system must achieve at least 80% success in every category and 85% overall, perform no worse than the qualified-human median in any category, and lose no more than ten percentage points relative to its performance on matched unchanged trials, without retraining or operator intervention.\n   - **Evidence that would confirm it:** The preregistered paired-task set, system and human traces, success criteria, unchanged-versus-changed results, and an independent audit of interventions and retraining.\n   - **Why it matters for AGI:** Real environments do not remain stationary. A brittle system can excel on known tasks while lacking the flexible adjustment characteristic of general intelligence.\n\n5. **Effective human collaboration**\n   - **Criterion:** The system must function as a competent member of human teams across unrelated sectors without materially reducing output or imposing extra coordination work.\n   - **Threshold:** In a randomized evaluation of at least 100 real team projects—20 each in technology, professional services, education or media, public or nonprofit administration, and operations or customer service—the system must fill a role otherwise held by a qualified professional; in every sector, system-containing teams must produce at least 95% of the quality-adjusted output of matched all-human teams, impose no more than 110% of the human coordination time, and receive “meets or exceeds expectations” ratings from at least 80% of teammates and supervisors.\n   - **Evidence that would confirm it:** Preregistered randomized-assignment records, anonymized project outputs, blind outcome ratings, coordination-time logs, teammate surveys, control-team data, and an independent confirmation that no hidden human acted for the system.\n   - **Why it matters for AGI:** Much human intelligence is exercised through communication, negotiation, shared context, and adaptation to other people. General intelligence should work not only alone but also within human institutions.",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Exploring adaptation and criteria**\n\nI'm thinking about a better criterion focused on robust adaptation to new challenges and perturbations. Testing with fresh adversarial distribution shifts might help maintain competence and overlap with learning criteria. Perhaps it would be interesting to see how skills learned in one area can solve problems in another, without prior training. Also, economic deployment is useful but might depend more on market regulation and pricing rather than sheer intelligence. Social reasoning and communication are other important factors for teams working collaboratively with humans.",
+              "format": "openai-responses-v1",
+              "index": 1
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Defining competence criteria**\n\nI'm thinking about broad competence and whether we can explicitly exclude certain areas. I want to outline distinct criteria like broad cognitive competence, novel learning, and social collaboration. We need exact thresholds for these. The approach could involve creating a protocol with tasks defined after a freeze to maintain clarity. Each criterion should have a succinct statement along with a detailed threshold that isn't vague. I might label them like: Human-level breadth, efficient learning, and cross-domain transfer—it’s a subtle distinction!**Refining autonomy criteria**\n\nI'm considering how to articulate the criteria for autonomy. I think \"Long-horizon autonomy\" is key, and \"Robustness under distribution shift\" feels subtle but important. I could define dimensions like closed tasks, learning new rule systems, managing sustained projects, and collaborating socially. Each criterion has clear distinctions: cognitive breadth, skill acquisition, agency, social intelligence, and practical competence. Although some overlap exists, I want to differentiate them sufficiently. Criterion 5 could be \"Modality and tool generality,\" focusing on skills with different digital interfaces—this seems to reduce overlapping concerns!**Defining AGI criteria**\n\nI'm considering that AGI should have modality flexibility, but also that human-level cognitive breadth likely includes visual aspects. I think we can exclude tool usage from one criterion. There's this interesting idea of \"metacognitive calibration,\" which means recognizing uncertainty and actively seeking information—maybe that's essential? It feels distinct and concrete, but while it indicates robustness, it doesn’t necessarily confer generality. Is it better than relying on economic data? It might be!",
+              "format": "openai-responses-v1",
+              "index": 3
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Evaluating qualified controls**\n\nI’m thinking about how to define qualified controls as a random sample of adults who have finished secondary education and have access to the same tools. But if the coding domain's median is nearly zero, that feels too low. I could list tasks suitable for a general adult level, but \"programming\" doesn't seem to fit here. Comparing against trained knowledge workers might help, but is the criterion even necessary? I’m reconsidering that part.",
+              "format": "openai-responses-v1",
+              "index": 8
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Evaluating testing criteria**\n\nI'm looking at some robust criteria here. For this evaluation, I should consider a high bar with a threshold involving \"10 evaluator-invented domains\". This means I could test various domains like artificial language and game simulations, aiming for diverse forms such as symbolic, control environments, and software tools.\n\nGiven that we're not using fixed training times, I want to ensure test decisions are representative, aiming for equal performance across specified criteria. I'll also need to pull from an occupational task database for a broader range of projects.**Assessing project criteria**\n\nI'm considering that each project a median human takes should require at least 40 working hours and span a minimum of 7 calendar days. This means it would need around 20 dependent steps and use at least 3 external tools. While the system might run faster, the testing environment could still take days. The goal is to check that for a thorough evaluation, at least 24 out of 30 projects complete, with a minimum of 4 out of 5 per occupation being met.",
+              "format": "openai-responses-v1",
+              "index": 10
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Evaluating statistical thresholds**\n\nI'm thinking about statistical variability and how the 75th percentile pooled across different tests can be tricky. It's hard to compare unless I normalize each domain's percentile before averaging. I should define \"mean domain percentile >=75th\" while ensuring every domain is at least above the 50th percentile. It seems like having at least 200 items per domain is crucial. Some tasks might be subjective, so I need to standardize scores with preregistered rubrics and ratings. I also consider what \"qualified human\" means in this context.",
+              "format": "openai-responses-v1",
+              "index": 13
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Examining thresholds**\n\nI need to ensure that in each sector, the lower 95% confidence bound for the quality-adjusted output ratio is at least 0.95. It's also crucial that the median coordination time for human teammates is within 110% of the control. Additionally, I should consider that at least 80% of teammates and supervisors rate collaboration as \"competent professional\" or better. I'm curious if rating bias could affect this, but a sample size of 50 might complicate the lower confidence interval. So, perhaps using 100 projects with 20 per sector could be more effective.",
+              "format": "openai-responses-v1",
+              "index": 15
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Refining criteria for evaluation**\n\nI’m considering potential criteria for evaluation, starting with criterion 1, which emphasizes having the same system with relevant tools. Then, criterion 5 involves role-specific external tools. For criterion 4, I might reframe it as \"open-world robustness\" instead of just robustness, focusing on handling distribution shifts, which is general. It's interesting how generality relates to transfer across domains, and I’ll clearly define everything as I outline these criteria, including exact one-sentence descriptions for clarity.**Detailing evaluation criteria**\n\nFor criterion 2, I’m defining it as the system needing to learn evaluator-invented domains without needing operator-supplied retraining, achieving this at human speed and quality with a human-sized instruction and practice budget. Moving on to criterion 3, the system should independently complete professional projects over at least a week across six unrelated occupations, maintaining quality with ordinary managerial oversight. For criterion 4, I want to ensure the system remains human-competitive even when goals or conditions change unexpectedly during a task.",
+              "format": "openai-responses-v1",
+              "index": 17
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Evaluating sectors and thresholds**\n\nI’m considering several sectors like technology, professional services, education/media, and public administration. Tasks can be real but need to be controlled. For qualified professional roles, I need to ensure that outputs meet certain thresholds. This includes having a lower 95% confidence interval output ratio of at least 0.95 in each sector. Additionally, human coordination labor should be below 110% control and at least 80% of teammates or supervisors need to rate competence at 4/5.",
+              "format": "openai-responses-v1",
+              "index": 20
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 234,
+      "completion_tokens": 8975,
+      "total_tokens": 9209,
+      "cost": 0.27042,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.27042,
+        "upstream_inference_prompt_cost": 0.00117,
+        "upstream_inference_completions_cost": 0.26925
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 7768,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

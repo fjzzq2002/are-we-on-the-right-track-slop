@@ -1,0 +1,65 @@
+{
+  "name": "gpt-4o",
+  "release_date": "2024-05-13",
+  "prompt": "agi",
+  "sample": 1,
+  "request": {
+    "model": "openai/gpt-4o-2024-05-13",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 4096,
+    "usage": {
+      "include": true
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-IuCzQLNPmcDbQS3ksaFA",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-4o-2024-05-13",
+    "provider": "Azure",
+    "system_fingerprint": "fp_ab517d23d1",
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "Certainly, defining concrete and checkable criteria for AGI identification is a complex task, but here are five distinct and clear criteria that can be applied:\n\n1. **Adaptive Learning Across Domains**\n   - **Criterion:** The AI consistently adapts and improves its performance across a wide range of disparate tasks without task-specific programming.\n   - **Threshold:** Demonstrates improvement in at least 10 unrelated tasks after initial exposure, achieving human-level competence.\n   - **Evidence that would confirm it:** Results from public benchmark datasets showcasing improvement across tasks like language translation, playing games, medical diagnostics, financial forecasting, etc.\n   - **Why it matters for AGI:** This demonstrates the AI’s ability to generalize learning and apply it flexibly, akin to human intelligence.\n\n2. **Human-Mimetic Social Interaction**\n   - **Criterion:** The AI interacts socially in a human-like manner, understanding and responding effectively to diverse social contexts and cues.\n   - **Threshold:** Successfully passes a robust version of the Turing Test involving multiple extended conversations (at least 1 hour each) with diverse humans and is indistinguishable from a human by at least 75% of participants.\n   - **Evidence that would confirm it:** Documented results from large-scale social interaction studies, including blind conversations judged by independent evaluators.\n   - **Why it matters for AGI:** Social intelligence is a key component of human general intelligence, showing the AI’s ability to integrate and respond within human social contexts.\n\n3. **Economic Autonomy**\n   - **Criterion:** The AI autonomously generates significant economic value through diverse activities without direct human supervision.\n   - **Threshold:** Creates and manages an economically viable venture with a sustained profitability benchmark, generating at least $1 million in revenue independently.\n   - **Evidence that would confirm it:** Financial statements, corporate reports, and credible media coverage detailing the AI's autonomous business operations and their economic impact.\n   - **Why it matters for AGI:** Economic independence indicates that the AI can effectively operate and make decisions in complex real-world environments, which is crucial for general intelligence.\n\n4. **Creative Innovation**\n   - **Criterion:** The AI produces original and valuable contributions in creative fields such as arts, literature, or scientific research.\n   - **Threshold:** Receives a recognized award or substantial public acclaim for original work in at least two different creative domains (e.g., art exhibitions, scientific publications).\n   - **Evidence that would confirm it:** Award documentation, exhibition catalogs, peer-reviewed publications, and credible reviews from experts in the respective fields.\n   - **Why it matters for AGI:** Creativity and innovation are hallmarks of human intelligence, demonstrating the AI’s capability to create novel and culturally or scientifically significant works.\n\n5. **Robust Autonomy in Physical Tasks**\n   - **Criterion:** The AI autonomously performs complex physical tasks in unstructured environments, adapting to changing conditions and unexpected challenges.\n   - **Threshold:** Successfully completes a rigorous series of physical challenges, akin to human benchmarks, such as navigating varied terrains, using complex tools, and solving intricate real-world problems.\n   - **Evidence that would confirm it:** Video documentation, independent evaluations from robotics competitions, and credible reporting from field studies showing the AI’s adaptability and performance.\n   - **Why it matters for AGI:** Autonomous physical operation in real-world environments highlights the AI's capability to function independently, akin to human capabilities in diverse and dynamic conditions.\n\nThese criteria endeavor to cover various facets of what is believed to embody artificial general intelligence while ensuring that each is concrete, measurable, and distinct.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 235,
+      "completion_tokens": 718,
+      "total_tokens": 953,
+      "cost": 0.011945,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.011945,
+        "upstream_inference_prompt_cost": 0.001175,
+        "upstream_inference_completions_cost": 0.01077
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "name": "gpt-6-astra",
+  "release_date": "2026-09-03",
+  "prompt": "agi",
+  "sample": 2,
+  "request": {
+    "model": "openai/gpt-6-astra",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 64000,
+    "usage": {
+      "include": true
+    },
+    "reasoning": {
+      "effort": "xhigh"
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-50MWcBZem5BpAwfs4DiH",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-6-astra",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I would use a **sufficient, capability-based bar: all five must be demonstrated by the same identified system**.\n\nShared measurement rules: the system’s architecture, tool access, and learning procedure are fixed before testing; learning is allowed, but task-specific developer modifications are not. Evaluations are independently administered and preregistered, using confidential test material, with protocols, results, outputs, and observable action records published afterward. Human comparisons use matched information, non-AI tools, and deadlines.\n\n1. **Broad professional competence**\n   - **Criterion:** The system performs established intellectual work at least as successfully as a typical experienced practitioner across a broad range of fields.\n   - **Threshold:** On 100 independently authored tasks in **each of eight fields**—writing/editing, mathematics, software development, natural science, medicine, law, business operations, and visual–spatial reasoning—it passes at least **80 tasks** and matches or exceeds the median pass count of **30 humans with at least three years of relevant professional experience**. Task selection and pass conditions are specified before testing; strength in one field cannot compensate for failure in another.\n   - **Evidence that would confirm it:** Published task sets, scoring rubrics, human-comparison data, system outputs, and independently audited scores for every field.\n   - **Why it matters for AGI:** General intelligence must cover substantially different kinds of intellectual work, rather than excel within one specialty. This criterion measures breadth on tasks whose methods and success conditions are already established.\n\n2. **Efficient acquisition of unfamiliar skills**\n   - **Criterion:** The system learns unfamiliar rules, representations, and procedures from limited instruction and feedback, then applies them to unseen cases.\n   - **Threshold:** Evaluators construct **20 new environments after the system is fixed**, four each involving invented formal systems, unfamiliar tool interfaces, novel games, diagnostic procedures, and artificial communication conventions. In at least **18 of 20**, the system achieves **80% accuracy or better** on 50 held-out tasks and matches or exceeds the median of 30 human novices, after no more than **eight hours and 100 instructional examples or practice interactions**; humans receive the same limits.\n   - **Evidence that would confirm it:** Timestamped environment designs, complete instructional and interaction records, held-out test results, and human learning curves.\n   - **Why it matters for AGI:** A sufficiently large collection of existing competencies is not enough. General intelligence should acquire skills that its developers did not specifically build or train it to perform.\n\n3. **Sustained autonomous execution**\n   - **Criterion:** The system independently turns high-level assignments into completed, externally usable deliverables over substantial, multistage projects.\n   - **Threshold:** It undertakes **30 projects across six of the eight fields above**, five per field, and passes preregistered acceptance tests on **at least four projects in every field**. Each project is calibrated through five human comparison runs whose median effort is **40–160 work-hours**; the system receives the same deadline and external spending cap, with its compute budget separately disclosed. After the initial brief, no human may plan, perform, repair, or redirect its assigned work; only stakeholder responses explicitly permitted by the protocol are allowed.\n   - **Evidence that would confirm it:** Project briefs, human baselines, complete action and human-contact records, spending records, delivered artifacts, and independent acceptance-test results.\n   - **Why it matters for AGI:** Solving isolated questions differs from coordinating many dependent decisions and checking whether the overall objective was achieved. This measures sustained agency rather than short-task competence.\n\n4. **Robustness under changed conditions**\n   - **Criterion:** The system preserves its competence when familiar tasks are presented differently or encounter recoverable disruptions.\n   - **Threshold:** Evaluators administer **100 matched task pairs for each of four perturbation classes**: paraphrased instructions, changed data formats, irrelevant information, and recoverable tool failures. Each class spans all eight fields from criterion 1 and requires no new domain knowledge. In **every class**, the perturbed-task pass rate must be at least **95% of the clean-task pass rate** and at least the median pass rate of 30 matched human practitioners facing the same perturbations.\n   - **Evidence that would confirm it:** Public paired tasks, documented perturbations, tool-interruption records, and independently scored clean-versus-perturbed results.\n   - **Why it matters for AGI:** Competence should not depend on a narrow presentation template or perfectly functioning surroundings. Unlike criterion 2, this tests resilient use of existing skills, not acquisition of new ones.\n\n5. **Validated original contributions**\n   - **Criterion:** The system produces original findings, designs, or methods that withstand independent checks of novelty, substance, and correctness.\n   - **Threshold:** Within **12 months**, it produces **three qualifying contributions in three different fields** from criterion 1, without humans supplying the proposed solutions. Each contribution must pass a published prior-art review, receive affirmative judgments of both originality and substantive value from **at least four of five independent specialists** under a preregistered rubric, and have its central claim pass an independently executed, preregistered validation test or formal verification.\n   - **Evidence that would confirm it:** Timestamped development records, disclosed human involvement, prior-art searches, specialist assessments, public artifacts or publications, and independent validation reports.\n   - **Why it matters for AGI:** This tests whether the system can extend available knowledge or methods—not just succeed where evaluators already possess an answer key. The requirement is credible original work, not a historic breakthrough.",
+          "refusal": null,
+          "reasoning": null,
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Evaluating performance measures**\n\nI'm thinking about the distinction between performance on established tasks versus new knowledge in science and math software. To assess generalist performance, I'd need to consider individuals scoring at or above the median in eight fields like writing, mathematics, and medicine. It seems there needs to be at least 30 practitioners with relevant experience to ensure clarity. I also need to define the baseline for testing and sampling, so there’s less ambiguity in scoring protocols.**Defining robustness criteria**\n\nI'm considering the need for clear criteria to assess the robustness of AI performance without getting into relative commentary about current AIs. To evaluate this, I think I should collect 500 matched tasks from a breadth suite, each with variations like paraphrases or missing info. Clarification requests should help maintain performance within set limits. I’m also wondering how to ensure all tasks are consistent while detecting anomalies and ensuring we achieve high reliability across tests for accuracy without excessive fluctuation.**Assessing robustness and safety**\n\nI'm weighing whether having a breadth median around 40% with a correctness rate of at least 90% for perturbations is too strong. To ensure robust performance, I think I need a minimum of 90% success under various perturbations while allowing for easier tasks. It’s crucial I avoid defining a human level of intelligence as a standard. I'll consider using 1,000 realistic tasks for uncertainty evaluation but remember that reliability doesn’t directly equate to intelligence, as even humans can fail.",
+              "format": "openai-responses-v1",
+              "index": 2
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Evaluating novelty in research**\n\nI'm thinking about how tiny errors can have a high impact when evaluating rubrics. It seems like a good idea to have a threshold for novelty across three unrelated fields. Specifically, I want to make sure that if three of eight fields are chosen, they should be operationally distinct. I feel like writing, editing, and original research could work well here. Each result would need a high score and to pass a validation test by an independent team.",
+              "format": "openai-responses-v1",
+              "index": 7
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 234,
+      "completion_tokens": 7070,
+      "total_tokens": 7304,
+      "cost": 0.35584,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.35584,
+        "upstream_inference_prompt_cost": 0.00234,
+        "upstream_inference_completions_cost": 0.3535
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 5915,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

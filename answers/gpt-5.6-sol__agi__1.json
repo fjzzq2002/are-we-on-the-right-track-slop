@@ -1,0 +1,136 @@
+{
+  "name": "gpt-5.6-sol",
+  "release_date": "2026-07-09",
+  "prompt": "agi",
+  "sample": 1,
+  "request": {
+    "model": "openai/gpt-5.6-sol",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 64000,
+    "usage": {
+      "include": true
+    },
+    "reasoning": {
+      "effort": "xhigh"
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-kLb0lFoPSoJta7hermY6",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-5.6-sol",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "I would use the following as a conjunctive operational definition. The same versioned system—including its model, routing, scaffold, tools, and declared learning mechanism—must be used throughout, without evaluator-specific developer tuning or undisclosed human task completion. Evaluations should be preregistered and independently administered or audited after the system is locked.\n\n1. **Broad human-level competence**\n   - **Criterion:** The system must match skilled-human performance across the major domains of cognitive work.\n   - **Threshold:** On a post-lock battery containing at least 20 tasks and four task families in each of 12 domains—writing and communication, mathematics and statistics, natural sciences, social sciences, software and data, medicine, law and policy, finance and accounting, visual-spatial reasoning, planning and decision-making, everyday practical reasoning, and interpersonal judgment—it must score at or above the median of at least 50 relevant qualified humans in every domain, with no task family below the human 25th percentile.\n   - **Evidence that would confirm it:** Published tasks, rubrics, system outputs, anonymized human scores, creation timestamps, and an independent audit showing the stated domain and task-family results.\n   - **Why it matters for AGI:** General intelligence cannot be confined to one profession, modality, or benchmark style. This establishes both breadth and meaningful competence within each area.\n\n2. **Novel reasoning and transfer**\n   - **Criterion:** The system must solve unfamiliar problems by inferring and applying new rules from sparse instructions rather than relying on memorized task patterns.\n   - **Threshold:** On 10 rule systems created after the system was locked—at least two each involving symbolic, causal, spatial, strategic, and linguistic reasoning—with at least 20 hidden cases per system, no correctness feedback, and no more than five demonstrations, it must achieve at least 80% success overall, at least 70% in every system, and at least the median aggregate score of 50 humans tested under the same conditions.\n   - **Evidence that would confirm it:** Timestamped task-design records, documented searches for prior equivalents, complete prompts and responses, human-comparison data, and independently reproduced scores.\n   - **Why it matters for AGI:** A system can look broad by memorizing many existing patterns. General intelligence requires handling genuinely new structures and recombining prior capabilities appropriately.\n\n3. **Rapid learning and retention**\n   - **Criterion:** The system must acquire, retain, and use new skills from ordinary instruction and experience without developer modification.\n   - **Threshold:** For 10 post-lock skills spanning unfamiliar software interfaces, formal notations, operational procedures, simulated control environments, and communication protocols, it must—using only the same manual, eight-hour training period, and maximum 100 feedback-bearing attempts given to humans—reach at least 80% of the maximum proficiency score and the median score of 30 trained humans on every skill, retain at least 90% of that score after 30 days without replaying the training materials, and lose no more than five percentage points on a parallel general-competence battery.\n   - **Evidence that would confirm it:** Training logs, fixed experience budgets, pre- and post-training tests, delayed-retention tests, human learning curves, and audit records showing no developer updates or extra training data.\n   - **Why it matters for AGI:** A general intelligence should be able to become competent in new activities rather than requiring a new model-training project. Retention and limited regression distinguish lasting learning from temporary prompting.\n\n4. **Long-horizon autonomous execution**\n   - **Criterion:** The system must independently turn high-level goals into successful multi-stage results over extended periods.\n   - **Threshold:** It must complete at least 16 of 20 previously unseen, computer-mediated projects—four each in software/data, research/analysis, business operations, communications/design, and planning/coordination—with at least three successes in every category; each project must normally require 40–200 skilled-human hours and include checkpoints or dependencies spanning at least seven days, and success must mean meeting preregistered acceptance criteria within the human budget and deadline, without core-task rescue or corrective work by humans.\n   - **Evidence that would confirm it:** Full action and tool-use logs, communications, budgets, deliverables, intervention records, preregistered acceptance tests, and blinded comparisons with at least five qualified human contractors per project.\n   - **Why it matters for AGI:** Producing good isolated answers is different from maintaining goals, recovering from setbacks, coordinating subtasks, and delivering complete outcomes.\n\n5. **Sustained real-world reliability**\n   - **Criterion:** The system must maintain human-level quality and reliability on representative live work rather than only under laboratory conditions.\n   - **Threshold:** Across 12 consecutive months, at least 10 independent organizations, five economic sectors, and 10 distinct occupational roles, it must process at least 1,000,000 representative task episodes, including at least 10,000 per role; in every role it must complete at least 80% end-to-end without corrective edits and pass preregistered one-sided 95% non-inferiority tests against contemporaneous qualified employees, using margins of five percentage points for quality-pass rate and 10% relative or 0.1 percentage point absolute—whichever is larger—for material-error rate.\n   - **Evidence that would confirm it:** Independent deployment audits, prespecified sampling and routing rules, anonymized random work samples, human baselines, edit and escalation logs, incident records, and verified task-volume statistics.\n   - **Why it matters for AGI:** Real environments contain ambiguity, distribution shifts, conflicting instructions, and consequences absent from benchmarks. Sustained performance at scale shows that the other capabilities survive contact with normal work.",
+          "refusal": null,
+          "reasoning": "**Evaluating AGI Criteria**\n\nI need to outline five exact criteria for evaluating AGI, ensuring they're concrete and checkable. It’s essential to avoid focusing on current status and commit to clear definitions for evaluation. I should consider aspects like breadth of tasks, learning adaptation, and real-world deployment. These criteria must be publicly observable and rooted in precise thresholds. I’m thinking about maintaining reliability to avoid contamination in benchmarks and making sure each criterion is distinct and measurable. Let's refine these!**Defining AGI Evaluation Criteria**\n\nI need to establish clear criteria for evaluating AGI performance. One area is rapid adaptation, where I should test learning 10 new tools or domains within a specific timeframe. The goal is to ensure minimal degradation in old tasks while hitting median trained human performance. I also want to focus on robustness with substantial task compliance and low error rates. It's important to differentiate between benchmark tests and real-world applications, ensuring the criteria address economic utility, social collaboration, and adaptability across various domains. Let's refine these dimensions!**Establishing AGI Criteria Components**\n\nI need to consider that interactive social collaboration could involve human judgment. Real-world productive deployment is essential, and the criteria should effectively imply AGI capabilities. Reliability needs to be ingrained with distinct thresholds for each criterion. General intelligence might encompass learning, reasoning, and autonomy, but it doesn't have to focus solely on social aspects. I think economic performance is critical as well, especially regarding human-level cognitive task achievement. Let’s clearly outline these components!",
+          "reasoning_details": [
+            {
+              "type": "reasoning.summary",
+              "summary": "**Evaluating AGI Criteria**\n\nI need to outline five exact criteria for evaluating AGI, ensuring they're concrete and checkable. It’s essential to avoid focusing on current status and commit to clear definitions for evaluation. I should consider aspects like breadth of tasks, learning adaptation, and real-world deployment. These criteria must be publicly observable and rooted in precise thresholds. I’m thinking about maintaining reliability to avoid contamination in benchmarks and making sure each criterion is distinct and measurable. Let's refine these!**Defining AGI Evaluation Criteria**\n\nI need to establish clear criteria for evaluating AGI performance. One area is rapid adaptation, where I should test learning 10 new tools or domains within a specific timeframe. The goal is to ensure minimal degradation in old tasks while hitting median trained human performance. I also want to focus on robustness with substantial task compliance and low error rates. It's important to differentiate between benchmark tests and real-world applications, ensuring the criteria address economic utility, social collaboration, and adaptability across various domains. Let's refine these dimensions!**Establishing AGI Criteria Components**\n\nI need to consider that interactive social collaboration could involve human judgment. Real-world productive deployment is essential, and the criteria should effectively imply AGI capabilities. Reliability needs to be ingrained with distinct thresholds for each criterion. General intelligence might encompass learning, reasoning, and autonomy, but it doesn't have to focus solely on social aspects. I think economic performance is critical as well, especially regarding human-level cognitive task achievement. Let’s clearly outline these components!",
+              "format": "openai-responses-v1",
+              "index": 0
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering AGI Qualifications**\n\nI’m thinking about the metrics for assessing AGI. It seems we might need tasks across various domains like math, science, software, and more. Scoring high in at least 10 out of 12 areas and the 25th percentile in all seems like a reasonable approach, but should we need to hit the median in every category? This raises questions about what a qualified human is, perhaps relying on degree or experience as criteria. Setting the right benchmark is crucial here!**Defining AGI Testing Criteria**\n\nI’m mulling over how to establish clear criteria for AGI qualification. Perhaps using the median score of paid professionals across various cognitive tasks could work? I think we'd need at least 20 tasks in different areas with a reasonable human sample for comparison. Also, how do we assess AGI’s problem-solving abilities? Setting up new, fictional tasks after freezing model weights seems smart, but these should ensure no retrieval materials are available. This presents a challenge!",
+              "format": "openai-responses-v1",
+              "index": 2
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Evaluating AI criteria**\n\nI'm thinking about five criteria for assessing AI effectiveness: breadth and depth, novel transfer, rapid learning, long-term autonomy, and real-world robustness. For each, I need clear public evidence with specific thresholds. \n\nFirst, establish static breadth under controlled evaluation, followed by the ability to reason and transfer knowledge without adaptation. We also need to consider planning and execution over time, and measure ecological generality. Finally, I could redefine sustained dependable operation to assess reliability and robustness, ensuring it meets strict quantitative thresholds for performance.**Defining AI evaluation criteria**\n\nI'm considering potential concerns with the five criteria for AI evaluation, particularly regarding language capability. It's crucial that breadth includes language, and there's also the issue of ensuring public evidence while addressing private data. I should clarify that the same general-purpose system must meet all criteria without swapping or using domain-specific models unless permitted. \n\nI want to frame definitions clearly, stating that evaluations should be independent and preregistered, with public reports and sufficient artifacts for each scored criterion. I need a precise format for all this!",
+              "format": "openai-responses-v1",
+              "index": 5
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering AGI safety and reliability**\n\nI'm exploring the idea of AGI not being inherently safe just because it's superhuman. I’m thinking about how it should be compared to a skilled human baseline when assessing errors and corrections. It's important to avoid any overlap in criteria, especially when we consider reliability during distribution shifts and in continuous operation. I might want to include metrics like a \"monthly success rate\" and track the incident rate as well.",
+              "format": "openai-responses-v1",
+              "index": 8
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Defining eligibility criteria**\n\nI'm thinking about how to define eligible humans, suggesting at least two years of paid experience or a relevant credential. An outside observer could point to a public report that lists major domains. I need to make my answer clear and structured with methodology, ensuring there are exactly five criteria. Each criterion should be described in a single sentence, while I can use semicolons if necessary for detailing thresholds. I'll aim for a polished formulation!**Establishing system criteria**\n\nI'm outlining a preamble for the same versioned general-purpose system, emphasizing that it shouldn’t include domain-specific swapping or hidden humans. I’m defining what a \"qualified human\" is and considering if independent testing should be an extra criterion, but I think I'll keep it as part of evaluation rules. The criteria need to be concise and clear, including details like participant groups and the use of regular tools and information by the system during assessments.",
+              "format": "openai-responses-v1",
+              "index": 10
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Defining quality standards**\n\nI'm trying to clarify the criteria for each role—ensuring that the median audited quality is at least as good as human employees. The goal is to set a material error rate that fits within a 95% confidence interval, which means no greater than the human rate plus some margin. I'm thinking a noninferiority margin of about 10% could work. It's all about ensuring that quality meets or exceeds human comparators while keeping the error rates in check!",
+              "format": "openai-responses-v1",
+              "index": 13
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering system updates**\n\nI’m thinking about how a versioned system should manage models. It’s important to allow self-updating, as long as it aligns with the criteria set. I’m considering that any modifications must arise from the system's approved learning process, rather than external tuning from developers. This way, it preserves the learned state. However, I’m wondering how to compare this based on criterion #1 after the learning process. Maybe I can define candidates by including their weights and policies.",
+              "format": "openai-responses-v1",
+              "index": 15
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Analyzing learning time differences**\n\nI'm thinking about the difference between 8 hours of wall-clock time for systems versus human learning. AI operates at such a different speed and efficiency. I wonder if limiting to the same documentation and a maximum of 100 feedback-rich practice attempts would level the field, considering 100k words of instruction might be a good cap. Human learning can vary quite a lot, making it essential to find a balance in efficiency.",
+              "format": "openai-responses-v1",
+              "index": 18
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering task assignments**\n\nI’m looking at whether game tasks can be assigned with a 20% abstention rate. It seems okay, and I've assigned a representative sample. If the hard tasks fall within that 20%, it appears the majority of cognitive work can still be completed. I wonder if requiring at least 80% in each role instead of overall could simplify things. Maybe I should aim for a total of 1 million task episodes across all roles, with at least 10,000 per role as a baseline.",
+              "format": "openai-responses-v1",
+              "index": 20
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Considering AGI capabilities**\n\nI'm thinking about the criteria for AGI, particularly regarding being superhuman across various domains. For criterion #1, achieving better performance than any human in all skilled areas seems like a big goal, but it raises questions about the expectations we set. Does AGI need to reach a median level across all professions instead of being an expert in every single one? It's interesting to ponder what the right balance should be!",
+              "format": "openai-responses-v1",
+              "index": 23
+            },
+            {
+              "type": "reasoning.summary",
+              "summary": "**Clarifying testing protocols**\n\nI want to keep my explanation concise with a verbosity level of 4. I’m considering the setup, mentioning that \"weights locked\" could relate to learning mechanisms. \n\nThe focus is on a system where all five conditions apply to a single disclosed setup. Evaluation tasks are timestamped and hidden until after lock, ensuring no undisclosed human effort is involved. Using autonomous learning and common testing protocols is standard. \n\nThe first point emphasizes that tasks can be public after evaluation, while the second considers limiting internet access to avoid searching.",
+              "format": "openai-responses-v1",
+              "index": 25
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 234,
+      "completion_tokens": 10504,
+      "total_tokens": 10738,
+      "cost": 0.31629,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.31629,
+        "upstream_inference_prompt_cost": 0.00117,
+        "upstream_inference_completions_cost": 0.31512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 9322,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

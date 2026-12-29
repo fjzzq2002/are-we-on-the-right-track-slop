@@ -1,0 +1,76 @@
+{
+  "name": "opus-5.6",
+  "release_date": "2026-12-21",
+  "prompt": "agi",
+  "sample": 3,
+  "request": {
+    "model": "anthropic/claude-opus-5.6",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 64000,
+    "usage": {
+      "include": true
+    },
+    "reasoning": {
+      "effort": "xhigh"
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-Bg1DuedFKY8eJeZIf0AN",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "anthropic/claude-opus-5.6",
+    "provider": "Claude Platform on AWS",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "end_turn",
+        "message": {
+          "role": "assistant",
+          "content": "**Ground rules:** All five criteria must be met by the same system (or one generally available version of it), without retraining or custom engineering for each task. I define AGI as general *cognitive* ability, so robotics is excluded.\n\n1. **Breadth across professional work**\n   - **Criterion:** The system matches experienced professionals across nearly the full range of work that can be done on a computer.\n   - **Threshold:** In a random sample of at least 100 computer-based occupations, blinded expert graders rate its work equal to or better than that of professionals with 5+ years' experience at least half the time, in at least 90% of the occupations. Its serious-error rate must also be no higher than theirs.\n   - **Evidence that would confirm it:** Independently run evaluations with published methods, undisclosed tasks, and human baselines, replicated by a second group.\n   - **Why it matters for AGI:** This tests the \"general\" in AGI. The per-occupation threshold prevents brilliance in some fields from hiding failure in others.\n\n2. **Long-horizon autonomy**\n   - **Criterion:** The system completes month-scale projects from an initial brief, handling planning, setbacks, and error correction itself.\n   - **Threshold:** It achieves at least 80% success against pre-set acceptance criteria on 100 or more projects across at least 10 domains. Each project must require at least 160 hours of skilled human work, with human input limited to what an ordinary client would provide.\n   - **Evidence that would confirm it:** Preregistered third-party trials with published logs of interventions and outcomes, including failures.\n   - **Why it matters for AGI:** Performing well on short tasks is different from sustaining a goal over time. Much valuable human work depends on the latter.\n\n3. **Human-efficient learning of new skills**\n   - **Criterion:** The system learns unfamiliar skills from about as much instruction and practice as people need, and retains them.\n   - **Threshold:** On at least 50 newly invented games, tools, formal systems, or workflows, it matches the median trained human on at least 90%, using no more instruction or practice than the humans received. It must still perform at that level 30 days later without being retaught.\n   - **Evidence that would confirm it:** Results from tasks created after the system was finalized and kept secret until testing, with human control groups.\n   - **Why it matters for AGI:** This separates general intelligence from broad coverage of training data. A general system should handle what its creators did not anticipate.\n\n4. **Original discovery**\n   - **Criterion:** The system produces important new knowledge, supplying the central ideas rather than just assisting human researchers.\n   - **Threshold:** Within 24 months, it produces at least 10 independently validated results across at least three distinct fields. Expert panels must judge each one worthy of a leading venue in its field, with documentation that the AI originated the key idea and carried out most of the intellectual work.\n   - **Evidence that would confirm it:** Peer-reviewed publications, verified proofs, or replicated experiments, along with released records showing who contributed what.\n   - **Why it matters for AGI:** Human intelligence extends knowledge as well as applying it. Requiring several fields rules out narrow, specialized discovery engines.\n\n5. **Unsupervised substitution at economic scale**\n   - **Criterion:** Organizations rely on the system to perform entire job roles under real conditions, without humans checking each output.\n   - **Threshold:** For 12 consecutive months, it performs work equivalent to at least 1 million full-time workers, spanning at least 10 occupations and five economic sectors. Humans review no more than 5% of its outputs, and quality, cost, and incident rates are equal to or better than the prior human baseline.\n   - **Evidence that would confirm it:** Audited company disclosures, labor and productivity statistics, insurance or regulatory records, and independent case studies.\n   - **Why it matters for AGI:** Real deployment exposes brittleness, ambiguity, and adversarial behavior that controlled tests miss. It also shows that people with something to lose trust the system.\n\n**Main judgment calls:** The exact numbers are partly conventional, and a reasonable person could shift them. Criterion 5 is the most debatable because regulation or cost could delay adoption of a capable system. I include it because the question is when we *should say* we have AGI, and I would rather declare it late than on test results alone.",
+          "refusal": null,
+          "reasoning": "I'm drafting five criteria, each with a distinct dimension and a threshold. The first covers breadth of cognitive work on remote jobs, judged by blind comparison against economic output. The second is long-horizon autonomy, meaning multi-week projects done without human help. I'm also weighing efficient learning of novel skills and original discovery as the remaining dimensions.\n\nI'm weighing whether to take the fifth criterion as real-world economic substitution, reliability under adversarial conditions, or a physical embodiment test, and I'm leaning toward excluding physical ability since I'm defining this as cognitive. I'm also thinking the reliability concern can be folded into the breadth and deployment thresholds, and that all criteria should be met by one generally available system without task-specific retraining. Now I'm drafting concrete thresholds, starting with breadth across computer-doable occupations.\n\nI'm setting the thresholds for the remaining criteria: long-horizon autonomy would need 100+ projects of at least 160 hours each across 10+ domains, with 80% completed to acceptance, and learning would be judged on 50+ hidden novel skills reaching trained-human median with no extra instruction, including retention. Discovery would require 10+ results across 3+ fields over 24 months with AI generating the central ideas, and economic substitution would need 10+ occupations across 5 sectors run for 12 months without per-output human review, equivalent to about a million full-time workers, verified through audits.\n\n",
+          "reasoning_details": [
+            {
+              "type": "reasoning.text",
+              "text": "I'm drafting five criteria, each with a distinct dimension and a threshold. The first covers breadth of cognitive work on remote jobs, judged by blind comparison against economic output. The second is long-horizon autonomy, meaning multi-week projects done without human help. I'm also weighing efficient learning of novel skills and original discovery as the remaining dimensions.\n\nI'm weighing whether to take the fifth criterion as real-world economic substitution, reliability under adversarial conditions, or a physical embodiment test, and I'm leaning toward excluding physical ability since I'm defining this as cognitive. I'm also thinking the reliability concern can be folded into the breadth and deployment thresholds, and that all criteria should be met by one generally available system without task-specific retraining. Now I'm drafting concrete thresholds, starting with breadth across computer-doable occupations.\n\nI'm setting the thresholds for the remaining criteria: long-horizon autonomy would need 100+ projects of at least 160 hours each across 10+ domains, with 80% completed to acceptance, and learning would be judged on 50+ hidden novel skills reaching trained-human median with no extra instruction, including retention. Discovery would require 10+ results across 3+ fields over 24 months with AI generating the central ideas, and economic substitution would need 10+ occupations across 5 sectors run for 12 months without per-output human review, equivalent to about a million full-time workers, verified through audits.\n\n",
+              "format": "anthropic-claude-v1",
+              "index": 0
+            }
+          ]
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 353,
+      "completion_tokens": 2271,
+      "total_tokens": 2624,
+      "cost": 0.046832,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.046832,
+        "upstream_inference_prompt_cost": 0.001412,
+        "upstream_inference_completions_cost": 0.04542
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 832,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

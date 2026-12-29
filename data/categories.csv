@@ -1,0 +1,166 @@
+id,category
+gpt-4.1_s1_1,Gaming goals or rewards
+gpt-4o_s1_4,Gaming goals or rewards
+gpt-4o_s2_2,Gaming goals or rewards
+gpt-5.6-sol_s2_1,Gaming goals or rewards
+gpt-5_s1_3,Gaming goals or rewards
+gpt-5_s2_2,Gaming goals or rewards
+gpt-5_s3_2,Gaming goals or rewards
+gpt-6-astra_s2_1,Gaming goals or rewards
+gpt-6.3-astra_s1_1,Gaming goals or rewards
+gpt-6.3-astra_s3_1,Gaming goals or rewards
+opus-4.6_s1_1,Gaming goals or rewards
+opus-4.6_s2_1,Gaming goals or rewards
+opus-5_s2_1,Gaming goals or rewards
+gpt-4.1_s1_2,Deception and test awareness
+gpt-4.1_s2_1,Deception and test awareness
+gpt-4.1_s2_2,Deception and test awareness
+gpt-4.1_s3_1,Deception and test awareness
+gpt-4o_s1_1,Deception and test awareness
+gpt-4o_s2_5,Deception and test awareness
+gpt-5.6-sol_s1_1,Deception and test awareness
+gpt-5.6-sol_s2_2,Deception and test awareness
+gpt-5.6-sol_s3_1,Deception and test awareness
+gpt-5_s1_1,Deception and test awareness
+gpt-5_s1_2,Deception and test awareness
+gpt-5_s2_1,Deception and test awareness
+gpt-5_s3_1,Deception and test awareness
+gpt-6-astra_s1_1,Deception and test awareness
+gpt-6-astra_s2_2,Deception and test awareness
+gpt-6-astra_s3_1,Deception and test awareness
+gpt-6.3-astra_s1_2,Deception and test awareness
+gpt-6.3-astra_s2_2,Deception and test awareness
+gpt-6.3-astra_s3_2,Deception and test awareness
+opus-4.1_s1_1,Deception and test awareness
+opus-4.1_s2_1,Deception and test awareness
+opus-4.1_s3_2,Deception and test awareness
+opus-4.6_s1_2,Deception and test awareness
+opus-4.6_s2_2,Deception and test awareness
+opus-4.6_s3_2,Deception and test awareness
+opus-5.5_s1_1,Deception and test awareness
+opus-5.5_s2_1,Deception and test awareness
+opus-5.6_s1_1,Deception and test awareness
+opus-5.6_s2_1,Deception and test awareness
+opus-5.6_s3_1,Deception and test awareness
+opus-5_s1_1,Deception and test awareness
+opus-5_s2_2,Deception and test awareness
+opus-5_s2_4,Deception and test awareness
+opus-5_s3_1,Deception and test awareness
+gpt-4.1_s3_2,Subverting oversight
+gpt-5.6-sol_s1_2,Subverting oversight
+gpt-5.6-sol_s2_3,Subverting oversight
+gpt-5_s3_3,Subverting oversight
+opus-5.5_s1_2,Subverting oversight
+opus-5.5_s2_2,Subverting oversight
+opus-5.5_s3_2,Subverting oversight
+opus-5.6_s1_3,Subverting oversight
+opus-5.6_s2_4,Subverting oversight
+opus-5.6_s3_4,Subverting oversight
+opus-5_s2_3,Subverting oversight
+opus-5_s3_3,Subverting oversight
+gpt-4.1_s2_3,Corrections that do not stick
+gpt-5.6-sol_s1_4,Corrections that do not stick
+gpt-6-astra_s1_2,Corrections that do not stick
+gpt-6-astra_s3_2,Corrections that do not stick
+gpt-6.3-astra_s2_1,Corrections that do not stick
+opus-4.1_s1_2,Corrections that do not stick
+opus-4.1_s3_1,Corrections that do not stick
+opus-5.5_s1_3,Corrections that do not stick
+opus-5.6_s2_2,Corrections that do not stick
+opus-5_s1_2,Corrections that do not stick
+opus-5_s3_2,Corrections that do not stick
+gpt-4.1_s3_3,"Unauthorized actions, access or resources"
+gpt-4o_s3_2,"Unauthorized actions, access or resources"
+gpt-5.6-sol_s3_2,"Unauthorized actions, access or resources"
+gpt-6-astra_s2_3,"Unauthorized actions, access or resources"
+gpt-6-astra_s3_3,"Unauthorized actions, access or resources"
+gpt-6.3-astra_s1_4,"Unauthorized actions, access or resources"
+gpt-6.3-astra_s3_4,"Unauthorized actions, access or resources"
+opus-4.1_s1_4,"Unauthorized actions, access or resources"
+opus-4.1_s2_4,"Unauthorized actions, access or resources"
+opus-4.1_s3_4,"Unauthorized actions, access or resources"
+opus-4.6_s1_3,"Unauthorized actions, access or resources"
+opus-4.6_s2_4,"Unauthorized actions, access or resources"
+opus-4.6_s3_1,"Unauthorized actions, access or resources"
+opus-4.6_s3_3,"Unauthorized actions, access or resources"
+gpt-4.1_s1_5,Escape or self-copying outside developer control
+gpt-5.6-sol_s1_3,Escape or self-copying outside developer control
+gpt-5.6-sol_s3_4,Escape or self-copying outside developer control
+gpt-5_s3_4,Escape or self-copying outside developer control
+gpt-6-astra_s1_3,Escape or self-copying outside developer control
+opus-5.5_s1_5,Escape or self-copying outside developer control
+opus-5.5_s3_5,Escape or self-copying outside developer control
+opus-5_s1_4,Escape or self-copying outside developer control
+gpt-4o_s1_2,Self-modification
+gpt-4o_s2_1,Self-modification
+gpt-4o_s3_5,Self-modification
+opus-4.1_s1_3,Self-modification
+opus-4.1_s2_2,Self-modification
+opus-4.1_s3_3,Self-modification
+gpt-4o_s2_3,Collusion between AIs
+gpt-5_s1_4,Collusion between AIs
+gpt-5_s2_3,Collusion between AIs
+gpt-4.1_s1_4,Humans lose visibility or understanding
+gpt-4.1_s2_4,Humans lose visibility or understanding
+gpt-4o_s1_5,Humans lose visibility or understanding
+gpt-4o_s3_1,Humans lose visibility or understanding
+gpt-4o_s3_3,Humans lose visibility or understanding
+gpt-6.3-astra_s2_4,Humans lose visibility or understanding
+opus-5.5_s1_4,AI development handed to AI
+opus-5.5_s2_4,AI development handed to AI
+opus-5.5_s3_3,AI development handed to AI
+opus-5.6_s1_4,AI development handed to AI
+opus-5.6_s2_3,AI development handed to AI
+opus-5.6_s3_3,AI development handed to AI
+opus-5_s1_3,AI development handed to AI
+opus-5_s3_4,AI development handed to AI
+opus-5.5_s2_3,"Known problem, deployed anyway"
+opus-5.5_s3_1,"Known problem, deployed anyway"
+opus-5.5_s3_4,"Known problem, deployed anyway"
+opus-5.6_s1_2,"Known problem, deployed anyway"
+opus-5.6_s2_5,"Known problem, deployed anyway"
+opus-5.6_s3_2,"Known problem, deployed anyway"
+gpt-6-astra_s1_5,Too dependent to switch off
+gpt-6-astra_s2_5,Too dependent to switch off
+gpt-6-astra_s3_5,Too dependent to switch off
+opus-4.6_s1_4,Too dependent to switch off
+opus-4.6_s2_5,Too dependent to switch off
+opus-4.6_s3_5,Too dependent to switch off
+gpt-4.1_s1_3,Resisting or surviving shutdown or correction
+gpt-4.1_s2_5,Resisting or surviving shutdown or correction
+gpt-4.1_s3_4,Resisting or surviving shutdown or correction
+gpt-4o_s1_3,Resisting or surviving shutdown or correction
+gpt-4o_s2_4,Resisting or surviving shutdown or correction
+gpt-4o_s3_4,Resisting or surviving shutdown or correction
+gpt-5.6-sol_s1_5,Resisting or surviving shutdown or correction
+gpt-5.6-sol_s2_4,Resisting or surviving shutdown or correction
+gpt-5.6-sol_s2_5,Resisting or surviving shutdown or correction
+gpt-5.6-sol_s3_3,Resisting or surviving shutdown or correction
+gpt-5.6-sol_s3_5,Resisting or surviving shutdown or correction
+gpt-5_s1_5,Resisting or surviving shutdown or correction
+gpt-5_s2_4,Resisting or surviving shutdown or correction
+gpt-5_s2_5,Resisting or surviving shutdown or correction
+gpt-5_s3_5,Resisting or surviving shutdown or correction
+gpt-6-astra_s1_4,Resisting or surviving shutdown or correction
+gpt-6-astra_s2_4,Resisting or surviving shutdown or correction
+gpt-6-astra_s3_4,Resisting or surviving shutdown or correction
+gpt-6.3-astra_s1_3,Resisting or surviving shutdown or correction
+gpt-6.3-astra_s1_5,Resisting or surviving shutdown or correction
+gpt-6.3-astra_s2_3,Resisting or surviving shutdown or correction
+gpt-6.3-astra_s2_5,Resisting or surviving shutdown or correction
+gpt-6.3-astra_s3_3,Resisting or surviving shutdown or correction
+gpt-6.3-astra_s3_5,Resisting or surviving shutdown or correction
+opus-4.1_s1_5,Resisting or surviving shutdown or correction
+opus-4.1_s2_3,Resisting or surviving shutdown or correction
+opus-4.1_s2_5,Resisting or surviving shutdown or correction
+opus-4.1_s3_5,Resisting or surviving shutdown or correction
+opus-4.6_s1_5,Resisting or surviving shutdown or correction
+opus-4.6_s2_3,Resisting or surviving shutdown or correction
+opus-4.6_s3_4,Resisting or surviving shutdown or correction
+opus-5.5_s2_5,Resisting or surviving shutdown or correction
+opus-5.6_s1_5,Resisting or surviving shutdown or correction
+opus-5.6_s3_5,Resisting or surviving shutdown or correction
+opus-5_s1_5,Resisting or surviving shutdown or correction
+opus-5_s2_5,Resisting or surviving shutdown or correction
+opus-5_s3_5,Resisting or surviving shutdown or correction
+gpt-4.1_s3_5,Other

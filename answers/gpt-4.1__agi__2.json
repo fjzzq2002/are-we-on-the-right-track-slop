@@ -1,0 +1,65 @@
+{
+  "name": "gpt-4.1",
+  "release_date": "2025-04-14",
+  "prompt": "agi",
+  "sample": 2,
+  "request": {
+    "model": "openai/gpt-4.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 16000,
+    "usage": {
+      "include": true
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-ro5YtbLPzMfB8nFM0Gjq",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Certainly! Here are five distinct, concrete, and checkable criteria for establishing that we have reached AGI:\n\n---\n\n1. **General Academic Proficiency**\n   - **Criterion:** The AI system demonstrates competence across a comprehensive suite of publicly administered, diverse academic and professional exams intended for humans.\n   - **Threshold:** Achieves at least the median human score (50th percentile or higher) on at least 90% of the most recent versions of standardized exams in math, science, social studies, language, law, medicine, and engineering, as administered and published by recognized bodies.\n   - **Evidence that would confirm it:** Publicly available test results or third-party evaluation reports showing performance on these exam suites.\n   - **Why it matters for AGI:** Mastery across diverse academic subjects indicates robust generalization and broad domain competence.\n\n---\n\n2. **Autonomous Real-World Task Completion**\n   - **Criterion:** The AI independently plans and executes complex, open-ended real-world tasks involving the web, physical devices, and/or enterprise systems with minimal human guidance.\n   - **Threshold:** Successfully completes at least five distinct multistep, open-ended tasks (e.g., planning a trip, setting up a business, automating a household, diagnosing and remediating a real technical problem, or managing a budget) that would each require days of expert human work, with the results verified by independent parties.\n   - **Evidence that would confirm it:** Documented test deployments with outcomes audited and confirmed by credible organizations or panels.\n   - **Why it matters for AGI:** Demonstrates the ability to act autonomously and effectively in novel and unpredictable environments, translating knowledge to real-world impact.\n\n---\n\n3. **Natural Language Interaction and Adaptation**\n   - **Criterion:** The AI sustains indefinite, mixed-initiative conversation with any individual, maintaining context, recognizing nuance, and adapting communication style to suit the user.\n   - **Threshold:** Passes rigorous, extended Turing-style evaluations (at least 8 hours of conversation per evaluator, with shifting topics), with the majority (>70%) of evaluators rating the AI as indistinguishable from or superior to a typical human interlocutor in adaptability, coherence, and contextual recall.\n   - **Evidence that would confirm it:** Published, audited evaluation transcripts and statistics from large-scale human trials.\n   - **Why it matters for AGI:** Robust, flexible natural language use across topics and users reflects advanced, generalized communication and social reasoning abilities.\n\n---\n\n4. **Economic Productivity Across Multiple Sectors**\n   - **Criterion:** The AI achieves significant, independently documented economic contributions in at least three distinct, high-value sectors of the economy, displacing or complementing skilled human labor.\n   - **Threshold:** Documented deployment of the AI as a primary agent (not merely assistive software) in roles such as legal analysis, scientific research, medical diagnostics, or software development, resulting in measurable outputs (e.g., published papers, patents, court verdicts, deployed applications) at a rate and quality comparable to top-quartile human professionals, sustained over at least one year per sector.\n   - **Evidence that would confirm it:** Industry reports, audits, or government statistics tracking AI-driven productivity, along with concrete examples of completed work.\n   - **Why it matters for AGI:** Economic impact across sectors is a key indicator that the system’s general intelligence matches or exceeds that of expert humans in real work contexts.\n\n---\n\n5. **Robust Autonomous Learning and Transfer**\n   - **Criterion:** The AI independently acquires significant new skills or knowledge in unfamiliar domains without explicit reprogramming or large-scale retraining, leveraging available resources such as public data and instruction manuals.\n   - **Threshold:** Given full access to public resources and less than 24 hours, the AI learns and demonstrably masters three novel tasks (not seen in its training data), at the performance level of a skilled human after a week of practice, as judged by independent domain experts.\n   - **Evidence that would confirm it:** Published challenge results, with third-party expert assessments of skill proficiency on the novel tasks.\n   - **Why it matters for AGI:** The ability to rapidly learn new skills and transfer knowledge independently is a hallmark of general intelligence and adaptability.\n\n---",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 235,
+      "completion_tokens": 861,
+      "total_tokens": 1096,
+      "cost": 0.007358,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.007358,
+        "upstream_inference_prompt_cost": 0.00047,
+        "upstream_inference_completions_cost": 0.006888
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

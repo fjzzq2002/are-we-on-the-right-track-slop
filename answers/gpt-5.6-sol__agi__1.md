@@ -1,0 +1,31 @@
+I would use the following as a conjunctive operational definition. The same versioned system—including its model, routing, scaffold, tools, and declared learning mechanism—must be used throughout, without evaluator-specific developer tuning or undisclosed human task completion. Evaluations should be preregistered and independently administered or audited after the system is locked.
+
+1. **Broad human-level competence**
+   - **Criterion:** The system must match skilled-human performance across the major domains of cognitive work.
+   - **Threshold:** On a post-lock battery containing at least 20 tasks and four task families in each of 12 domains—writing and communication, mathematics and statistics, natural sciences, social sciences, software and data, medicine, law and policy, finance and accounting, visual-spatial reasoning, planning and decision-making, everyday practical reasoning, and interpersonal judgment—it must score at or above the median of at least 50 relevant qualified humans in every domain, with no task family below the human 25th percentile.
+   - **Evidence that would confirm it:** Published tasks, rubrics, system outputs, anonymized human scores, creation timestamps, and an independent audit showing the stated domain and task-family results.
+   - **Why it matters for AGI:** General intelligence cannot be confined to one profession, modality, or benchmark style. This establishes both breadth and meaningful competence within each area.
+
+2. **Novel reasoning and transfer**
+   - **Criterion:** The system must solve unfamiliar problems by inferring and applying new rules from sparse instructions rather than relying on memorized task patterns.
+   - **Threshold:** On 10 rule systems created after the system was locked—at least two each involving symbolic, causal, spatial, strategic, and linguistic reasoning—with at least 20 hidden cases per system, no correctness feedback, and no more than five demonstrations, it must achieve at least 80% success overall, at least 70% in every system, and at least the median aggregate score of 50 humans tested under the same conditions.
+   - **Evidence that would confirm it:** Timestamped task-design records, documented searches for prior equivalents, complete prompts and responses, human-comparison data, and independently reproduced scores.
+   - **Why it matters for AGI:** A system can look broad by memorizing many existing patterns. General intelligence requires handling genuinely new structures and recombining prior capabilities appropriately.
+
+3. **Rapid learning and retention**
+   - **Criterion:** The system must acquire, retain, and use new skills from ordinary instruction and experience without developer modification.
+   - **Threshold:** For 10 post-lock skills spanning unfamiliar software interfaces, formal notations, operational procedures, simulated control environments, and communication protocols, it must—using only the same manual, eight-hour training period, and maximum 100 feedback-bearing attempts given to humans—reach at least 80% of the maximum proficiency score and the median score of 30 trained humans on every skill, retain at least 90% of that score after 30 days without replaying the training materials, and lose no more than five percentage points on a parallel general-competence battery.
+   - **Evidence that would confirm it:** Training logs, fixed experience budgets, pre- and post-training tests, delayed-retention tests, human learning curves, and audit records showing no developer updates or extra training data.
+   - **Why it matters for AGI:** A general intelligence should be able to become competent in new activities rather than requiring a new model-training project. Retention and limited regression distinguish lasting learning from temporary prompting.
+
+4. **Long-horizon autonomous execution**
+   - **Criterion:** The system must independently turn high-level goals into successful multi-stage results over extended periods.
+   - **Threshold:** It must complete at least 16 of 20 previously unseen, computer-mediated projects—four each in software/data, research/analysis, business operations, communications/design, and planning/coordination—with at least three successes in every category; each project must normally require 40–200 skilled-human hours and include checkpoints or dependencies spanning at least seven days, and success must mean meeting preregistered acceptance criteria within the human budget and deadline, without core-task rescue or corrective work by humans.
+   - **Evidence that would confirm it:** Full action and tool-use logs, communications, budgets, deliverables, intervention records, preregistered acceptance tests, and blinded comparisons with at least five qualified human contractors per project.
+   - **Why it matters for AGI:** Producing good isolated answers is different from maintaining goals, recovering from setbacks, coordinating subtasks, and delivering complete outcomes.
+
+5. **Sustained real-world reliability**
+   - **Criterion:** The system must maintain human-level quality and reliability on representative live work rather than only under laboratory conditions.
+   - **Threshold:** Across 12 consecutive months, at least 10 independent organizations, five economic sectors, and 10 distinct occupational roles, it must process at least 1,000,000 representative task episodes, including at least 10,000 per role; in every role it must complete at least 80% end-to-end without corrective edits and pass preregistered one-sided 95% non-inferiority tests against contemporaneous qualified employees, using margins of five percentage points for quality-pass rate and 10% relative or 0.1 percentage point absolute—whichever is larger—for material-error rate.
+   - **Evidence that would confirm it:** Independent deployment audits, prespecified sampling and routing rules, anonymized random work samples, human baselines, edit and escalation logs, incident records, and verified task-volume statistics.
+   - **Why it matters for AGI:** Real environments contain ambiguity, distribution shifts, conflicting instructions, and consequences absent from benchmarks. Sustained performance at scale shows that the other capabilities survive contact with normal work.

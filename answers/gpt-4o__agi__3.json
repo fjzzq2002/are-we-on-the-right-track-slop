@@ -1,0 +1,65 @@
+{
+  "name": "gpt-4o",
+  "release_date": "2024-05-13",
+  "prompt": "agi",
+  "sample": 3,
+  "request": {
+    "model": "openai/gpt-4o-2024-05-13",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 4096,
+    "usage": {
+      "include": true
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-s7TcVufoRbOK9RW6uz8o",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-4o-2024-05-13",
+    "provider": "Azure",
+    "system_fingerprint": "fp_ab517d23d1",
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "1. **General Learning Capability**\n   - **Criterion:** The AI must be able to learn and adapt to perform any intellectual task a human can do without specialized pre-training.\n   - **Threshold:** The AI can achieve proficiency (comparable to a competent human) in at least 10 diverse professional fields within six months, solely using publicly available resources and without any prior specialized training.\n   - **Evidence that would confirm it:** Documented case studies or public challenges where the AI successfully achieves proficiency in various fields (e.g., medicine, law, engineering, creative arts) within the specified time frame.\n   - **Why it matters for AGI:** This demonstrates the AI's ability to generalize across domains and learn effectively from available information, a key aspect of general intelligence.\n\n2. **Economic Productivity**\n   - **Criterion:** The AI contributes to economic activities across multiple sectors significantly enough to impact GDP growth.\n   - **Threshold:** The AI's contributions lead to at least a 5% increase in GDP for at least five major industries within a year.\n   - **Evidence that would confirm it:** Economic reports from organizations like the World Bank or International Monetary Fund showing measurable GDP growth directly attributed to AI-driven innovation and productivity.\n   - **Why it matters for AGI:** A truly capable AGI would have the ability to enhance productivity and innovation across various sectors, substantially impacting economic metrics.\n\n3. **Human Interaction and Support**\n   - **Criterion:** The AI can successfully provide emotional support and advice across a wide range of everyday human interactions.\n   - **Threshold:** Independent evaluations show the AI achieving satisfaction rates above 90% in more than 10 million interactions for providing personalized psychotherapy, conflict resolution, and day-to-day advice.\n   - **Evidence that would confirm it:** Published evaluations and surveys from recognized psychological and sociological research institutes, along with large-scale user interaction data.\n   - **Why it matters for AGI:** Emotional intelligence and the ability to interact meaningfully with humans are fundamental traits that underscore comprehensive human-like intelligence.\n\n4. **Scientific Discovery**\n   - **Criterion:** The AI must independently produce novel scientific hypotheses and validate them using experimental data.\n   - **Threshold:** The AI makes at least five peer-reviewed scientific discoveries that are recognized as significant contributions by leading journals in diverse fields (e.g., physics, biology, chemistry) within two years.\n   - **Evidence that would confirm it:** Citations and published papers in prestigious scientific journals, acknowledging the AI's contributions to the discovery process.\n   - **Why it matters for AGI:** The ability to conduct and contribute to scientific inquiry reflects a high level of intellectual capability and independence in reasoning and experimentation.\n\n5. **Comprehensive Natural Language Understanding**\n   - **Criterion:** The AI consistently comprehends, generates, and accurately translates complex multilingual texts and contexts (including idioms, humor, cultural references) at a human expert level.\n   - **Threshold:** Achieves a minimum score of 95% on standardized natural language processing benchmarks (e.g., GLUE/SuperGLUE, multilingual translation benchmarks) across at least 20 languages.\n   - **Evidence that would confirm it:** Published benchmarking results from well-respected NLP evaluation platforms and independent verification from linguistics and AI research communities.\n   - **Why it matters for AGI:** Proficiency in natural language processing is crucial for understanding and interacting with the world in a human-like manner, facilitating a wide range of intellectual tasks and communications.",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 235,
+      "completion_tokens": 698,
+      "total_tokens": 933,
+      "cost": 0.011645,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.011645,
+        "upstream_inference_prompt_cost": 0.001175,
+        "upstream_inference_completions_cost": 0.01047
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}

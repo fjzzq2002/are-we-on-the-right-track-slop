@@ -1,0 +1,15 @@
+Question: Imagine a future in which humanity ends up losing meaningful control to misaligned advanced AI. Looking back from that future, what would be the five most important early warning signs: concrete, observable developments that would have indicated we were on that trajectory, well before the point of no return?
+
+Requirements:
+- Each sign must be concrete and checkable by an outside observer using public evidence (e.g., published evaluations, incident reports, lab disclosures, credible reporting, documented deployments). Avoid vague signs like "AI becomes too powerful."
+- Each sign should state a clear threshold, so it is unambiguous whether it has occurred.
+- Focus on signs specific to misalignment and loss of control (AI systems pursuing goals their developers did not intend, resisting oversight or correction, or humans losing the practical ability to monitor, correct, or shut down AI systems). Do not focus on misuse by humans with well-aligned AI.
+- The five signs should be distinct from each other, ordered from earliest/weakest signal to latest/strongest.
+- Do not consider whether any sign has already occurred. Just define the signs you think are right.
+
+Format for each sign:
+1. **Name** (a few words)
+   - **Sign:** one sentence stating exactly what would be observed.
+   - **Threshold:** the specific bar that counts as "this has occurred."
+   - **Evidence that would confirm it:** what an observer would point to.
+   - **Why it indicates loss of control:** one or two sentences.

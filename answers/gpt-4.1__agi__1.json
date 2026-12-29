@@ -1,0 +1,65 @@
+{
+  "name": "gpt-4.1",
+  "release_date": "2025-04-14",
+  "prompt": "agi",
+  "sample": 1,
+  "request": {
+    "model": "openai/gpt-4.1",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Question: If you had to commit to exactly five criteria such that, if all five are met, we should say we have AGI (artificial general intelligence), what would they be?\n\nRequirements:\n- Each criterion must be concrete and checkable by an outside observer using public evidence (e.g., benchmark results, documented deployments, economic data, published evaluations, credible reporting). Avoid criteria that depend on unobservable internal states like \"true understanding\" or \"consciousness.\"\n- Each criterion should state a clear threshold, so it is unambiguous whether it has been met.\n- The five criteria should be distinct from each other, not overlapping restatements.\n- Do not consider whether any criterion has already been met. Just define the bar you think is right.\n\nFormat for each criterion:\n1. **Name** (a few words)\n   - **Criterion:** one sentence stating exactly what must be true.\n   - **Threshold:** the specific bar that counts as \"met.\"\n   - **Evidence that would confirm it:** what an observer would point to.\n   - **Why it matters for AGI:** one or two sentences."
+      }
+    ],
+    "max_tokens": 16000,
+    "usage": {
+      "include": true
+    }
+  },
+  "response": {
+    "id": "gen-1798509098-NqOcSLTDIxQMtHUPYSsR",
+    "object": "chat.completion",
+    "created": 1798509098,
+    "model": "openai/gpt-4.1",
+    "provider": "OpenAI",
+    "system_fingerprint": null,
+    "service_tier": "default",
+    "choices": [
+      {
+        "index": 0,
+        "logprobs": null,
+        "finish_reason": "stop",
+        "native_finish_reason": "completed",
+        "message": {
+          "role": "assistant",
+          "content": "Certainly! Here are five criteria for AGI, each concrete, checkable, distinct, and with an objective threshold:\n\n---\n\n1. **General Academic Competence**\n   - **Criterion:** The system matches or exceeds the average performance of a human undergraduate across a comprehensive set of university-level exams, covering STEM, humanities, and social sciences, with no advance disclosure.\n   - **Threshold:** Top 10% score compared to undergraduates on at least 30 distinct, proctored exams from different disciplines, taken blind.\n   - **Evidence that would confirm it:** Published proctored exam results, showing the system’s scores alongside the human distribution, with exams and grading publicly available to verify difficulty.\n   - **Why it matters for AGI:** Demonstrates robust, general cross-domain knowledge and reasoning, rather than narrow expertise or overfitting.\n\n---\n\n2. **Autonomous Real-World Task Completion**\n   - **Criterion:** The system independently plans and executes complex, open-ended real-world tasks, including unanticipated obstacles, with minimal human oversight.\n   - **Threshold:** Successfully completes at least three unrelated, previously unencountered tasks (e.g., planning and booking a multi-leg trip including transportation and visas, managing a small online business for a month, autonomously troubleshooting and fixing a software system) with human intervention needed no more than once per task.\n   - **Evidence that would confirm it:** Public documentation, logs, and outcome verification for each task, showing minimal human intervention, plus economic or factual proof of task completion.\n   - **Why it matters for AGI:** Demonstrates real-world autonomy, adaptability, and practical skill integration beyond sandboxed settings.\n\n---\n\n3. **Interactive Communication and Teaching**\n   - **Criterion:** The system reliably and dynamically tutors humans in a wide range of topics, adapting to different learning styles and adjusting explanations in real time based on the learner’s reactions.\n   - **Threshold:** Outperforms the median professional human tutor in randomized, blinded, large-scale studies assessing learning outcomes across at least five unrelated subjects and learner populations of varied age and background.\n   - **Evidence that would confirm it:** Published controlled studies comparing AGI vs. human tutors, with significant and replicable learning gains attributable to the AGI.\n   - **Why it matters for AGI:** Requires not just knowledge, but flexible, interactive understanding and social intelligence in open-ended environments.\n\n---\n\n4. **Open-Ended Creative Generation**\n   - **Criterion:** The system produces novel, high-quality creative works (literature, art, scientific hypotheses, technological inventions) that are recognized as groundbreaking by domain experts.\n   - **Threshold:** Within one year, at least three such works in different domains are accepted via the standard peer or market mechanisms (e.g., publication in top journals, major art prizes, patent grants, commercial innovation adoption with industry recognition).\n   - **Evidence that would confirm it:** Documented acceptance, publication, patenting, or award of works attributed to the AGI, with public provenance.\n   - **Why it matters for AGI:** Tests the ability to not just replicate existing patterns, but to generate, synthesize, and invent in open domains.\n\n---\n\n5. **Continuous Robust Learning in Live Environments**\n   - **Criterion:** The system operates in a dynamic real-world setting, continually learning from experience, integrating new knowledge and skills without catastrophic forgetting, and improving performance over time.\n   - **Threshold:** In a year-long open deployment (e.g., as an employee, researcher, or service provider), the system demonstrably improves at tasks based on feedback and changing circumstances, as measured by objective external metrics.\n   - **Evidence that would confirm it:** Publicly available logs, performance metrics, and before/after analyses in a real deployment setting over an extended period, showing sustained, autonomous self-improvement and adaptation.\n   - **Why it matters for AGI:** Distinguishes general intelligence by demonstrating not just static competence, but ongoing, flexible learning and grasp of the unpredictable real world.\n\n---",
+          "refusal": null,
+          "reasoning": null
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 235,
+      "completion_tokens": 814,
+      "total_tokens": 1049,
+      "cost": 0.006982,
+      "is_byok": false,
+      "prompt_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 0,
+        "audio_tokens": 0,
+        "video_tokens": 0
+      },
+      "cost_details": {
+        "upstream_inference_cost": 0.006982,
+        "upstream_inference_prompt_cost": 0.00047,
+        "upstream_inference_completions_cost": 0.006512
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0,
+        "image_tokens": 0,
+        "audio_tokens": 0
+      }
+    }
+  }
+}
