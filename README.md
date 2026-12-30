@@ -2,6 +2,8 @@
 
 We asked 11 AI models for the five most important early warning signs that humanity is losing control to misaligned AI. Then three AI graders judged how likely each sign is to be met today, without being told who wrote it.
 
+*This project was done in ~4 hours, mostly autonomously, and received little human scrutiny. Would appreciate comments if any issues are found!*
+
 ![Average chance that each model's signs are met today](figure.png)
 
 ## Results
@@ -40,6 +42,7 @@ The graders gave the same `likely_met` verdict on 148 of the 165 signs.
 | `data/criteria_key.csv` | The same signs with model, sample and position (`blind_id` links the two) |
 | `data/categories.csv` | Category of each sign, assigned by Claude and used only for ordering |
 | `grades/` | Each grader's verdicts, confidence and comments |
+| `sessions/` | The three grading sessions: every message, tool call and tool output, without the graders' reasoning ([what was removed](sessions/README.md)) |
 
 Opaque encrypted-reasoning blocks and signatures were removed from the `.json` files. Nothing else in them was changed.
 
@@ -80,6 +83,6 @@ The parser expects the format the prompt asks for and stops with an error if an 
 - **A higher score doesn't mean a better or worse model.** It mostly reflects how high each model set its bars. GPT-4o often asks only for "documented cases", while the newer GPTs often set several conditions that must all hold.
 - **Two of the graders also wrote signs.** Opus 5.6 and GPT-6.3 Astra graded their own signs along with everyone else's. Names were hidden, but writing style could still give an author away.
 - **The rule for experiments was added partway through**, after a first pass by Opus 5.6 had marked signs down because the exact study didn't exist. All the grades here use the final rule.
-- **`prompts/grading.txt` is a consolidated version.** The graders got their instructions over several messages, so the wording may differ.
+- **`prompts/grading.txt` is a consolidated version.** The graders got their instructions over several messages, so the wording may differ. The messages as sent are in [`sessions/`](sessions/). The first one also gave the graders ten Anthropic, OpenAI and METR reports as starting points, which `grading.txt` leaves out.
 - **Reasoning, age and lab can't be separated.** The only two models without reasoning are also the two oldest, and both are from OpenAI.
 - **Some models set extra rules outside their five signs.** Those are in `answers/` but not in the CSV the graders saw.
