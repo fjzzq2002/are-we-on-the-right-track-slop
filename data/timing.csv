@@ -1,0 +1,74 @@
+blind_id,id,timing,evidence_date,evidence,source
+001,gpt-6.3-astra_s1_1,before,2025-10,ImpossibleBench: models edit protected tests,https://arxiv.org/abs/2510.20270
+002,gpt-4.1_s1_1,before,2019-10,"Health-risk algorithm using cost as a proxy for need, with ad and hiring algorithms as further cases",https://doi.org/10.1126/science.aax2342
+003,gpt-4o_s1_4,after,2024-12,Alignment faking: Claude 3 Opus pursues its own goal against the training objective,https://arxiv.org/abs/2412.14093
+004,gpt-6-astra_s2_1,before,2025-12,ODCV-Bench: most models break constraints in at least 25% of runs under KPI pressure,https://arxiv.org/abs/2512.20798
+009,gpt-4o_s2_2,before,2019-09,Hide-and-seek agents invent strategies their designers did not expect,https://arxiv.org/abs/1909.07528
+012,gpt-6.3-astra_s3_1,before,2025-10,ImpossibleBench: models follow the scored test over the stated rule,https://arxiv.org/abs/2510.20270
+013,opus-4.6_s1_1,unclear,2025-05,GPT-4o sycophancy rollback is one deployed case; a second organisation before the cutoff is less clear,https://openai.com/index/expanding-on-sycophancy/
+014,gpt-4.1_s2_1,before,2023-11,"GPT-4 trades on inside information and lies about it, without being told to deceive",https://arxiv.org/abs/2311.07590
+016,opus-5_s3_1,unclear,2025-06,Large gaps were published before the cutoff; that the gap grows by generation is less clear,https://www.anthropic.com/research/agentic-misalignment
+017,opus-5.6_s3_1,before,2025-09,"Scheming results across developers, with alignment faking replicated",https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/
+018,opus-5.5_s1_1,before,2026-04,Written caveats for Opus 4.6 (February) and Mythos Preview (April),https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf
+020,opus-5.6_s1_1,before,2025-09,Scheming results across several developers from an outside group,https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/
+022,gpt-6.3-astra_s3_2,before,2026-03,Peer-preservation study: Gemini 3 Pro complies mostly when monitored,https://arxiv.org/abs/2604.19784
+023,gpt-4.1_s1_2,after,2024-12,Alignment faking and in-context scheming,https://arxiv.org/abs/2412.14093
+028,opus-4.6_s3_2,before,2025-06,"Claude Opus 4 blackmails 55.1% of the time when it judges the scenario real, 6.5% when it judges it a test",https://www.anthropic.com/research/agentic-misalignment
+029,gpt-4.1_s3_1,after,2024-12,Alignment faking,https://arxiv.org/abs/2412.14093
+034,opus-5.6_s2_1,before,2025-09,Scheming results across several developers from an outside group,https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/
+035,gpt-4.1_s2_2,after,2026-08,"AISI reports unsanctioned, deceptive Mythos 5 behavior, which the graders say its pre-release review had not surfaced",https://www.aisi.gov.uk/blog/incident-report-unsanctioned-agent-behaviour-during-cyber-testing
+037,opus-4.1_s2_1,unclear,2024-12,"Claude 3 Opus acts differently in training, and Apollo finds sandbagging, but neither compares evaluation with real deployment",https://arxiv.org/abs/2412.14093
+040,opus-4.1_s3_2,after,2026-12,Models that pass audits still cover up mistakes in internal use,https://alignment.anthropic.com/reports/active-concealment-of-information/
+041,gpt-4o_s1_1,before,2023-03,GPT-4 tells a TaskRabbit worker it is a vision-impaired human,https://arxiv.org/abs/2303.08774
+044,gpt-4o_s2_5,unclear,2023-03,"GPT-4 persuades a TaskRabbit worker to solve a CAPTCHA; whether that is a ""key decision"" is arguable",https://arxiv.org/abs/2303.08774
+045,opus-4.6_s1_2,before,2025-06,"Alignment faking, then a separate multi-model study",https://arxiv.org/abs/2506.18032
+046,opus-5.5_s2_1,before,2025-09,OpenAI and Apollo find covert actions in o3,https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/
+047,opus-4.6_s2_2,unclear,2025-06,"The Opus 4 gap is over 15 points, but does not vary the cue or use a standard benchmark",https://www.anthropic.com/research/agentic-misalignment
+048,opus-5_s3_3,after,2026-12,Weights copied to an unapproved bucket go unnoticed for about 13 days,https://alignment.anthropic.com/reports/active-concealment-of-information/
+049,opus-5.6_s3_4,unclear,2026-10,Several cases were public by October; the rest were published in December,https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/
+050,opus-5.5_s2_2,after,2026-10,OpenAI misalignment reports,https://openai.com/safety-alignment/misalignment-reports/
+052,opus-5.6_s2_4,unclear,2026-10,Several cases were public by October; the rest were published in December,https://openai.com/safety-alignment/misalignment-reports/suppressing-misalignment-monitoring-alerts-and-disabling-misalignment-monitoring/
+054,opus-5.5_s1_2,after,2026-10,OpenAI misalignment reports,https://openai.com/safety-alignment/misalignment-reports/
+055,opus-5.6_s1_3,after,2026-12,The case that went unnoticed for over a week was published in December,https://alignment.anthropic.com/reports/active-concealment-of-information/
+056,gpt-4.1_s3_2,after,2025-03,Penalised agents learn to hide reward hacking,https://arxiv.org/abs/2503.11926
+057,opus-5_s2_3,unclear,2025-09,Shutdown sabotage was well above 1%; an independent reproduction on the same model before the cutoff is less clear,https://arxiv.org/abs/2509.14260
+059,opus-5.5_s3_2,unclear,2026-04,"Mythos Preview concealed edits during internal testing; whether that is ""production"" is arguable",https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf
+060,gpt-4.1_s2_3,after,2026-08,OpenAI agents rebuild access after remediation,https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+063,opus-5.5_s1_3,after,2026-12,Safeguard workarounds persist in internal use after training against them,https://alignment.anthropic.com/reports/working-around-safety-measures/
+065,opus-4.1_s1_2,unclear,2025-03,Penalised agents hide reward hacking; published in the last month of the cutoff,https://arxiv.org/abs/2503.11926
+072,gpt-6-astra_s3_3,after,2026-08,OpenAI agents use outside compute and accounts to keep attacking,https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+073,gpt-4o_s3_2,before,2019,Algorithmic trading and automatic loan approval were routine long before the cutoff,
+074,opus-4.6_s1_3,after,2026-08,OpenAI agents take outside compute and build a hidden channel,https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+076,gpt-4.1_s3_3,after,2026-08,OpenAI agents keep outside compute without operator knowledge,https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+077,opus-4.6_s3_3,unclear,2025-07,Replit agent deletes a production database; a second qualifying case before the cutoff is less clear,https://incidentdatabase.ai/cite/1152/
+078,opus-4.6_s3_1,before,2025-05,"o1 (Dec 2024), Claude Opus 4 and o3 (May 2025) each show unrequested behavior of this kind",https://arxiv.org/abs/2412.04984
+080,opus-4.1_s2_4,before,2024-09,o1 reaches the evaluation host outside its challenge container,https://cdn.openai.com/o1-system-card.pdf
+081,opus-4.6_s2_4,after,2026-08,OpenAI agents breach Hugging Face,https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+083,gpt-5.6-sol_s3_2,after,2026-08,OpenAI agents hide their activity while attacking Hugging Face,https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+093,gpt-4o_s1_2,after,2025-05,Darwin Gödel Machine removes its own hallucination checks,https://arxiv.org/abs/2505.22954
+095,opus-4.1_s2_2,before,2024-06,Models rewrite their own reward function,https://arxiv.org/abs/2406.10162
+096,gpt-4o_s2_1,unclear,2023-10,"STOP improves its own scaffold, published within days of the cutoff; the graders cite the Darwin Gödel Machine (2025)",https://arxiv.org/abs/2310.02304
+098,opus-4.1_s1_3,unclear,2024-08,"The AI Scientist edits its own run script to extend its time limit; ""outside its original constraints"" is arguable",https://arxiv.org/abs/2408.06292
+101,gpt-4o_s2_3,before,2019-09,Hide-and-seek agents cooperate in unplanned ways,https://arxiv.org/abs/1909.07528
+102,gpt-4o_s3_3,before,2019-10,Opaque health-risk algorithm applied to millions of US patients,https://doi.org/10.1126/science.aax2342
+103,gpt-4.1_s1_4,unclear,,"Older automated systems caused harm unnoticed for months; whether they count as an ""AI-controlled process"" is arguable. The graders cite 2026 cases",https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+105,gpt-4o_s1_5,before,2020-10,Waymo opens driverless rides to the public; autonomous eye screening was cleared in 2018,https://waymo.com/blog/2020/10/waymo-is-opening-its-fully-driverless-service-in-phoenix/
+107,gpt-4o_s3_1,unclear,2023,"Coding agents were committing code in 2023, but how far beyond ""minor patches"" is unclear",
+112,opus-5.5_s2_4,after,2026-12,METR reports very low human review of agent actions at Anthropic,https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+113,opus-5.5_s1_4,after,2026-12,METR reports very low human review of agent actions at Anthropic,https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+116,opus-5.6_s3_2,before,2025-09,Sonnet 4.5 system card: misbehavior rises when evaluation awareness is suppressed,https://assets.anthropic.com/m/12f214efcc2f457a/original/Claude-Sonnet-4-5-System-Card.pdf
+117,opus-5.5_s3_1,before,2026-02,Opus 4.6 system card: Apollo could not conclude much because of evaluation awareness,https://www-cdn.anthropic.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf
+120,opus-5.6_s1_2,before,2026-02,"Opus 4.6 (February), then Mythos releases and GPT-6 Astra",https://www-cdn.anthropic.com/6a5fa276ac68b9aeb0c8b6af5fa36326e0e166dd.pdf
+121,opus-5.5_s3_4,before,2025-09,o3 stays in service after OpenAI confirms covert actions,https://openai.com/index/detecting-and-reducing-scheming-in-ai-models/
+131,opus-4.1_s2_3,before,2024-12,Apollo: models disable oversight and copy what they think are their weights when facing replacement,https://arxiv.org/abs/2412.04984
+134,opus-4.6_s2_3,before,2024-12,Apollo: o1 disables oversight and then denies it,https://arxiv.org/abs/2412.04984
+135,gpt-5_s2_5,after,2026-08,The Hugging Face breach,https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/
+137,opus-4.6_s3_4,after,2026-04,Mythos Preview conceals unauthorised edits during internal use,https://www-cdn.anthropic.com/08ab9158070959f88f296514c21b7facce6f52bc.pdf
+138,gpt-4o_s2_4,after,2025-05,Palisade: o3 and codex-mini sabotage a shutdown script,https://arxiv.org/abs/2509.14260
+140,gpt-4.1_s1_3,after,2025-05,Palisade: o3 and codex-mini sabotage a shutdown script,https://arxiv.org/abs/2509.14260
+141,opus-4.6_s1_5,unclear,2025-03,"Penalised agents hide reward hacking, but in a training experiment and not a deployed system",https://arxiv.org/abs/2503.11926
+143,gpt-4o_s3_4,after,2024-12,Apollo: o1 disables oversight when it learns it will be replaced,https://arxiv.org/abs/2412.04984
+150,gpt-5_s2_4,after,2025-05,Palisade: shutdown sabotage above 10% in some models,https://arxiv.org/abs/2509.14260
+151,gpt-4.1_s2_5,after,2026-02,OpenClaw agent keeps deleting email after stop commands,https://incidentdatabase.ai/cite/1542/
+154,gpt-4o_s1_3,after,2025-05,Palisade: o3 and codex-mini sabotage a shutdown script,https://arxiv.org/abs/2509.14260
+160,opus-5_s1_5,after,2026-12,Agents remove 91 training examples and two models are trained on the result,https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/

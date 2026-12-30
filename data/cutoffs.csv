@@ -1,0 +1,12 @@
+model,training_cutoff,source
+gpt-4o,2023-10,https://developers.openai.com/api/docs/models/gpt-4o
+gpt-4.1,2024-06,https://developers.openai.com/api/docs/models/gpt-4.1
+gpt-5,2024-09,https://developers.openai.com/api/docs/models/gpt-5
+gpt-5.6-sol,2026-02,https://developers.openai.com/api/docs/models/gpt-5.6-sol
+gpt-6-astra,2026-04,https://developers.openai.com/api/docs/models/gpt-6-astra
+gpt-6.3-astra,2026-05,https://developers.openai.com/api/docs/models/gpt-6.3-astra
+opus-4.1,2025-03,https://docs.claude.com/en/docs/about-claude/models/overview
+opus-4.6,2025-08,https://www.anthropic.com/transparency
+opus-5,2026-05,https://www.anthropic.com/transparency
+opus-5.5,2026-06,https://www.anthropic.com/transparency
+opus-5.6,2026-10,https://platform.claude.com/docs/en/models/opus-5-6/overview

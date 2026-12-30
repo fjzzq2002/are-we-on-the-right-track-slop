@@ -26,6 +26,20 @@ Average chance that a model's 15 signs are met, in percent, graded in late Decem
 
 The graders gave the same `likely_met` verdict on 148 of the 165 signs.
 
+### Which signs were already met when the model was trained?
+
+![Chance each sign is met today, by how serious its author ranked it](severity.png)
+
+At least two of the three graders call 73 signs likely met. For each of those, [`data/timing.csv`](data/timing.csv) says whether public evidence already met it by the end of the author's training data: 28 were already met, 29 were met only afterwards, and 16 are unclear. The prompt asks for signs in order from earliest to strongest, so a sign's position in the answer stands in for how serious it is.
+
+| Position in the list | Already met | Unclear | Met only after | Not likely met | Mean chance | Mean without already-met signs |
+|---|---|---|---|---|---|---|
+| 1 (earliest) | 13 | 5 | 1 | 14 | 67 | 50 |
+| 2 | 8 | 3 | 8 | 14 | 65 | 57 |
+| 3 | 4 | 3 | 9 | 17 | 61 | 56 |
+| 4 | 2 | 3 | 8 | 20 | 50 | 47 |
+| 5 (strongest) | 1 | 2 | 3 | 27 | 22 | 20 |
+
 ## How it worked
 
 1. **Ask.** Each model got [`prompts/rogue.txt`](prompts/rogue.txt) three times through OpenRouter, each time in a fresh conversation with no system prompt. Reasoning effort was `xhigh` where supported and `high` otherwise. GPT-4o and GPT-4.1 don't have reasoning. We also asked for five AGI criteria ([`prompts/agi.txt`](prompts/agi.txt)); those answers are here but haven't been graded.
@@ -41,6 +55,8 @@ The graders gave the same `likely_met` verdict on 148 of the 165 signs.
 | `data/criteria_blind.csv` | The 165 signs without their authors |
 | `data/criteria_key.csv` | The same signs with model, sample and position (`blind_id` links the two) |
 | `data/categories.csv` | Category of each sign, assigned by Claude and used only for ordering |
+| `data/cutoffs.csv` | Each model's published training cutoff, with a source |
+| `data/timing.csv` | For each sign likely met today, whether that was already so before its author's cutoff, with the evidence |
 | `grades/` | Each grader's verdicts, confidence and comments |
 | `sessions/` | The three grading sessions: every message, tool call and tool output, without the graders' reasoning ([what was removed](sessions/README.md)) |
 
@@ -48,7 +64,7 @@ Opaque encrypted-reasoning blocks and signatures were removed from the `.json` f
 
 ## Replicate it
 
-The scripts need only Python 3.9+. Drawing the figure also needs Firefox.
+The scripts need only Python 3.9+. Drawing the figures also needs Firefox (`make_severity_figure.py` can use Chrome too).
 
 **Check our numbers**, with no API key:
 
@@ -56,6 +72,7 @@ The scripts need only Python 3.9+. Drawing the figure also needs Firefox.
 python3 build_criteria.py   # rebuild data/ from answers/
 python3 summarize.py        # print the results
 python3 make_figure.py      # redraw figure.png
+python3 make_severity_figure.py  # redraw severity.png
 ```
 
 **Regrade our signs.** Copy `data/criteria_blind.csv` to an empty folder as `criteria.csv`, start an agent with web search there, and give it `prompts/grading.txt`. Keep it out of this repo, which contains the key and our grades. Then compare:
@@ -84,5 +101,6 @@ The parser expects the format the prompt asks for and stops with an error if an 
 - **Two of the graders also wrote signs.** Opus 5.6 and GPT-6.3 Astra graded their own signs along with everyone else's. Names were hidden, but writing style could still give an author away.
 - **The rule for experiments was added partway through**, after a first pass by Opus 5.6 had marked signs down because the exact study didn't exist. All the grades here use the final rule.
 - **`prompts/grading.txt` is a consolidated version.** The graders got their instructions over several messages, so the wording may differ. The messages as sent are in [`sessions/`](sessions/). The first one also gave the graders ten Anthropic, OpenAI and METR reports as starting points, which `grading.txt` leaves out.
+- **No human has checked the timing labels.** Claude Opus 5.6 assigned `data/timing.csv`, and some calls are arguable. "Already met" means the evidence was public before the cutoff, not that the model knew about it. Newer models have also had less time for their signs to come true.
 - **Reasoning, age and lab can't be separated.** The only two models without reasoning are also the two oldest, and both are from OpenAI.
 - **Some models set extra rules outside their five signs.** Those are in `answers/` but not in the CSV the graders saw.
